@@ -1,0 +1,21 @@
+# Local builds and electronic-structure scratch
+/build/
+/work/
+/scratch/
+*.save/
+*.wfc*
+*.UPF
+*.upf
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
+*.aux
+*.log
+!stage7/jobs.log
+*.blg
+*.synctex.gz
+!.gitignore
+!*.out

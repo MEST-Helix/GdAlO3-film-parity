@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and identify the repository revision used."
+title: "Magnetic-Plane Parity and Altermagnetic Spin Splitting in GdAlO3 Films"
+type: dataset
+authors:
+  - family-names: Kong
+    given-names: Xiang Yang
+    affiliation: "School of Materials Science and Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
+  - family-names: Ren
+    given-names: Wei
+    affiliation: "Physics Department, Materials Genome Institute, International Centre for Quantum and Molecular Structures, Shanghai University, Shanghai, 200444, China"
+keywords:
+  - GdAlO3
+  - altermagnetism
+  - density functional theory
+  - Quantum ESPRESSO
+  - spin splitting

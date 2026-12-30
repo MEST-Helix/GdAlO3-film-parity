@@ -1,0 +1,3313 @@
+
+     Program PWSCF v.7.6 starts on 20Dec2026 at 19:56:41 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     8 processors
+
+     MPI processes distributed on     1 nodes
+     0 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from stage3/reverse/pw.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file Gd.paw.z_18.atompaw.wentzcovitch.v1.2.upf: wavefunction(s)  6S 0P 5D 0D 4F 0F renormalized
+     file Gd.paw.z_18.atompaw.wentzcovitch.v1.2.upf: wavefunction(s)  6S 0P 5D 0D 4F 0F renormalized
+     file Al.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  3S 3P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+
+     R & G space division:  proc/nbgrp/npool/nimage =       8
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         394     198     52                70308    24860    3408
+     Max         395     199     53                70321    24867    3423
+     Sum        3157    1585    421               562519   198921   27341
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       9.9230  a.u.
+     unit-cell volume          =    4164.2373 (a.u.)^3
+     number of atoms/cell      =           16
+     number of atomic types    =            4
+     number of electrons       =       108.00
+     number of Kohn-Sham states=           72
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.2500
+     number of iterations used =           14  local-TF  mixing
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+     Hubbard projectors: ortho-atomic
+     Hubbard parameters of DFT+U (Dudarev formulation) in eV:
+     U(Gd1-4f) =  6.0000
+     U(Gd2-4f) =  6.0000
+
+     Internal variables: lda_plus_u =T, lda_plus_u_kind = 0
+
+     Internal variables: orbital_resolved =F, hub_pot_fix =F, apply_U = F
+
+     celldm(1)=   9.922952  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.009522   0.000000 )  
+               a(3) = (   0.000000   0.000000   4.221794 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.000000  0.000000 )  
+               b(2) = (  0.000000  0.990568  0.000000 )  
+               b(3) = (  0.000000  0.000000  0.236866 )  
+
+
+     PseudoPot. # 1 for Gd read from file:
+     ./pseudo/Gd.paw.z_18.atompaw.wentzcovitch.v1.2.upf
+     MD5 check sum: a44f32af2ba180e1a67c5cef9ff7f39b
+     Pseudo is Projector augmented-wave + core cor, Zval = 18.0
+     Generated using ATOMPAW code
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1110 points,  8 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+                l(7) =   3
+                l(8) =   3
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for Gd read from file:
+     ./pseudo/Gd.paw.z_18.atompaw.wentzcovitch.v1.2.upf
+     MD5 check sum: a44f32af2ba180e1a67c5cef9ff7f39b
+     Pseudo is Projector augmented-wave + core cor, Zval = 18.0
+     Generated using ATOMPAW code
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1110 points,  8 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+                l(7) =   3
+                l(8) =   3
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for Al read from file:
+     ./pseudo/Al.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: cfc449ca30b5f3223ec38ddd88ac046d
+     Pseudo is Projector augmented-wave + core cor, Zval =  3.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1135 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for O  read from file:
+     ./pseudo/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 0234752ac141de4415c5fc33072bef88
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Gd1              18.00   157.25000     Gd( 1.00)
+     Gd2              18.00   157.25000     Gd( 1.00)
+     Al                3.00    26.98154     Al( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+
+     Starting magnetic structure 
+     atomic species   magnetization
+     Gd1            -0.389
+     Gd2             0.389
+     Al              0.000
+     O               0.000
+
+      2 Sym. Ops. (no inversion) found
+
+
+                                    s                        frac. trans.
+
+      isym =  1     identity                                     
+
+ cryst.   s( 1) = (     1          0          0      )
+                  (     0          1          0      )
+                  (     0          0          1      )
+
+ cart.    s( 1) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym =  2     inv. 180 deg rotation - cart. axis [0,0,1]   
+
+ cryst.   s( 2) = (     1          0          0      )
+                  (     0          1          0      )
+                  (     0          0         -1      )
+
+ cart.    s( 2) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000 -1.0000000 )
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Gd2    tau(   1) = (   0.5170000   0.5393371   2.1108970  )
+         2        Gd1    tau(   2) = (   0.9830000   0.0345761   2.1108970  )
+         3        Al     tau(   3) = (   0.5000000   0.0000000   1.7564883  )
+         4        Al     tau(   4) = (   0.0000000   0.5047610   2.4653057  )
+         5        Al     tau(   5) = (   0.5000000   0.0000000   2.4653057  )
+         6        Al     tau(   6) = (   0.0000000   0.5047610   1.7564883  )
+         7        O      tau(   7) = (   0.4225000   0.0126190   2.1108970  )
+         8        O      tau(   8) = (   0.0775000   0.5173800   2.1108970  )
+         9        O      tau(   9) = (   0.6775000   0.2927614   1.7990173  )
+        10        O      tau(  10) = (   0.8225000   0.7975224   2.4227766  )
+        11        O      tau(  11) = (   0.3225000   0.7167606   2.5078347  )
+        12        O      tau(  12) = (   0.1775000   0.2119996   1.7139592  )
+        13        O      tau(  13) = (   0.3225000   0.7167606   1.7139592  )
+        14        O      tau(  14) = (   0.1775000   0.2119996   2.5078347  )
+        15        O      tau(  15) = (   0.6775000   0.2927614   2.4227766  )
+        16        O      tau(  16) = (   0.8225000   0.7975224   1.7990173  )
+
+   Crystallographic axes
+
+     site n.     atom                  positions (cryst. coord.)
+         1        Gd2    tau(   1) = (  0.5170000  0.5342500  0.5000000  )
+         2        Gd1    tau(   2) = (  0.9830000  0.0342500  0.5000000  )
+         3        Al     tau(   3) = (  0.5000000  0.0000000  0.4160526  )
+         4        Al     tau(   4) = (  0.0000000  0.5000000  0.5839474  )
+         5        Al     tau(   5) = (  0.5000000  0.0000000  0.5839474  )
+         6        Al     tau(   6) = (  0.0000000  0.5000000  0.4160526  )
+         7        O      tau(   7) = (  0.4225000  0.0125000  0.5000000  )
+         8        O      tau(   8) = (  0.0775000  0.5125000  0.5000000  )
+         9        O      tau(   9) = (  0.6775000  0.2900000  0.4261263  )
+        10        O      tau(  10) = (  0.8225000  0.7900000  0.5738737  )
+        11        O      tau(  11) = (  0.3225000  0.7100000  0.5940211  )
+        12        O      tau(  12) = (  0.1775000  0.2100000  0.4059789  )
+        13        O      tau(  13) = (  0.3225000  0.7100000  0.4059789  )
+        14        O      tau(  14) = (  0.1775000  0.2100000  0.5940211  )
+        15        O      tau(  15) = (  0.6775000  0.2900000  0.5738737  )
+        16        O      tau(  16) = (  0.8225000  0.7900000  0.4261263  )
+
+     number of k points=     2  Gaussian smearing, width (Ry)=  0.0100
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.2500000   0.2476420   0.0000000), wk =   0.5000000
+        k(    2) = (  -0.2500000   0.2476420   0.0000000), wk =   0.5000000
+
+                       cryst. coord.
+        k(    1) = (   0.2500000   0.2500000   0.0000000), wk =   0.5000000
+        k(    2) = (  -0.2500000   0.2500000   0.0000000), wk =   0.5000000
+
+     Dense  grid:   562519 G-vectors     FFT dimensions: (  64,  64, 270)
+
+     Smooth grid:   198921 G-vectors     FFT dimensions: (  45,  45, 192)
+
+     Dynamical RAM for                 wfc:       3.41 MB
+
+     Dynamical RAM for     wfc (w. buffer):      17.07 MB
+
+     Dynamical RAM for             U proj.:       0.66 MB
+
+     Dynamical RAM for  U proj. (w. buff.):       3.32 MB
+
+     Dynamical RAM for           str. fact:       4.29 MB
+
+     Dynamical RAM for           local pot:       0.00 MB
+
+     Dynamical RAM for          nlocal pot:      10.24 MB
+
+     Dynamical RAM for                qrad:      15.41 MB
+
+     Dynamical RAM for          rho,v,vnew:      12.81 MB
+
+     Dynamical RAM for               rhoin:       4.27 MB
+
+     Dynamical RAM for            rho*nmix:      60.09 MB
+
+     Dynamical RAM for           G-vectors:       4.21 MB
+
+     Dynamical RAM for          h,s,v(r/c):       0.95 MB
+
+     Dynamical RAM for          <psi|beta>:       0.24 MB
+
+     Dynamical RAM for                 psi:       6.83 MB
+
+     Dynamical RAM for                hpsi:       6.83 MB
+
+     Dynamical RAM for                spsi:       6.83 MB
+
+     Dynamical RAM for      wfcinit/wfcrot:       6.95 MB
+
+     Dynamical RAM for           addusdens:     607.29 MB
+
+     Estimated static dynamical RAM per process >      83.37 MB
+
+     Estimated max dynamical RAM per process >     750.74 MB
+
+     Estimated total dynamical RAM >       5.87 GB
+     Generating pointlists ...
+     new r_m :   0.1769 (alat units)  1.7550 (a.u.) for type    1
+     new r_m :   0.1769 (alat units)  1.7550 (a.u.) for type    2
+     new r_m :   0.1423 (alat units)  1.4122 (a.u.) for type    3
+     new r_m :   0.1423 (alat units)  1.4122 (a.u.) for type    4
+
+     Initial potential from superposition of free atoms
+
+     starting charge     107.9805, renormalised to     108.0000
+
+     negative rho (up, down):  1.657E-04 1.657E-04
+
+     HUBBARD ENERGY =    0.0000  (Ry)
+
+     STARTING HUBBARD OCCUPATIONS:
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   7.00000  0.00000  7.00000
+     Atomic magnetic moment for atom   1 =   7.00000
+     SPIN  1
+     eigenvalues:
+       1.000  1.000  1.000  1.000  1.000  1.000  1.000
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       1.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  1.000
+     SPIN  2
+     eigenvalues:
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.00000  7.00000  7.00000
+     Atomic magnetic moment for atom   2 =  -7.00000
+     SPIN  1
+     eigenvalues:
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  0.000
+     SPIN  2
+     eigenvalues:
+       1.000  1.000  1.000  1.000  1.000  1.000  1.000
+     eigenvectors (columns):
+       1.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       1.000  0.000  0.000  0.000  0.000  0.000  0.000
+       0.000  1.000  0.000  0.000  0.000  0.000  0.000
+       0.000  0.000  1.000  0.000  0.000  0.000  0.000
+       0.000  0.000  0.000  1.000  0.000  0.000  0.000
+       0.000  0.000  0.000  0.000  1.000  0.000  0.000
+       0.000  0.000  0.000  0.000  0.000  1.000  0.000
+       0.000  0.000  0.000  0.000  0.000  0.000  1.000
+
+     Number of occupied Hubbard levels =   14.0000
+
+     Atomic wfc used for Hubbard projectors are orthogonalized
+
+     Starting wfcs are  120 atomic wfcs
+     Checking if some PAW data can be deallocated... 
+       PAW data deallocated on    7 nodes for type:  1
+       PAW data deallocated on    7 nodes for type:  2
+       PAW data deallocated on    6 nodes for type:  3
+       PAW data deallocated on    3 nodes for type:  4
+
+     total cpu time spent up to now is        6.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.93358  0.05446  6.98804
+     Atomic magnetic moment for atom   1 =   6.87913
+     SPIN  1
+     eigenvalues:
+       0.964  0.989  0.993  0.993  0.997  0.998  0.999
+     eigenvectors (columns):
+      -0.000  0.000  0.617 -0.000  0.786 -0.000  0.032
+       0.655 -0.203  0.000  0.217  0.000  0.694  0.000
+      -0.630 -0.549 -0.000 -0.220  0.000  0.503  0.000
+      -0.000 -0.000 -0.190  0.000  0.189  0.000 -0.963
+      -0.000 -0.000 -0.763  0.000  0.589 -0.000  0.266
+      -0.399  0.672  0.000  0.450  0.000  0.432  0.000
+      -0.121 -0.453  0.000  0.837 -0.000 -0.281 -0.000
+     occupation matrix ns (before diag.):
+       0.995  0.000 -0.000  0.000  0.002 -0.000  0.000
+       0.000  0.983  0.013  0.000  0.000  0.010  0.001
+      -0.000  0.013  0.982 -0.000 -0.000 -0.005 -0.004
+       0.000  0.000 -0.000  0.999 -0.001  0.000  0.000
+       0.002  0.000 -0.000 -0.001  0.995  0.000 -0.000
+      -0.000  0.010 -0.005  0.000  0.000  0.988 -0.001
+       0.000  0.001 -0.004  0.000 -0.000 -0.001  0.992
+     SPIN  2
+     eigenvalues:
+       0.003  0.004  0.005  0.005  0.007  0.012  0.018
+     eigenvectors (columns):
+       0.000  0.899  0.411  0.000 -0.000  0.148 -0.000
+       0.728 -0.000 -0.000 -0.079 -0.238  0.000 -0.638
+       0.361  0.000 -0.000 -0.241 -0.606 -0.000  0.667
+       0.000  0.352 -0.882  0.000 -0.000  0.315 -0.000
+      -0.000 -0.259  0.231 -0.000 -0.000  0.938 -0.000
+       0.558 -0.000 -0.000 -0.037  0.745  0.000  0.362
+       0.170 -0.000  0.000  0.967 -0.142  0.000  0.128
+     occupation matrix ns (before diag.):
+       0.005  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.009 -0.006  0.000  0.000 -0.004 -0.001
+      -0.000 -0.006  0.011 -0.000 -0.000  0.002  0.001
+       0.000  0.000 -0.000  0.005  0.002  0.000  0.000
+       0.001  0.000 -0.000  0.002  0.011  0.000  0.000
+      -0.000 -0.004  0.002  0.000  0.000  0.007  0.000
+       0.000 -0.001  0.001  0.000  0.000  0.000  0.005
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.05446  6.93358  6.98804
+     Atomic magnetic moment for atom   2 =  -6.87913
+     SPIN  1
+     eigenvalues:
+       0.003  0.004  0.005  0.005  0.007  0.012  0.018
+     eigenvectors (columns):
+      -0.000  0.899  0.411 -0.000 -0.000 -0.148 -0.000
+      -0.728 -0.000  0.000 -0.079 -0.238 -0.000  0.638
+       0.361  0.000  0.000  0.241  0.606 -0.000  0.667
+      -0.000  0.352 -0.882  0.000  0.000 -0.315 -0.000
+      -0.000  0.259 -0.231 -0.000  0.000  0.938  0.000
+      -0.558  0.000  0.000 -0.037  0.745 -0.000 -0.362
+       0.170 -0.000 -0.000 -0.967  0.142  0.000  0.128
+     occupation matrix ns (before diag.):
+       0.005 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.009  0.006 -0.000  0.000 -0.004  0.001
+      -0.000  0.006  0.011 -0.000 -0.000 -0.002  0.001
+       0.000 -0.000 -0.000  0.005 -0.002  0.000 -0.000
+      -0.001  0.000 -0.000 -0.002  0.011  0.000  0.000
+      -0.000 -0.004 -0.002  0.000  0.000  0.007 -0.000
+      -0.000  0.001  0.001 -0.000  0.000 -0.000  0.005
+     SPIN  2
+     eigenvalues:
+       0.964  0.989  0.993  0.993  0.997  0.998  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.617 -0.000 -0.786 -0.000  0.032
+      -0.655 -0.203  0.000 -0.217  0.000 -0.694 -0.000
+      -0.630  0.549  0.000 -0.220  0.000  0.503  0.000
+      -0.000  0.000  0.190 -0.000 -0.189  0.000 -0.963
+      -0.000 -0.000 -0.763  0.000  0.589  0.000 -0.266
+       0.399  0.672  0.000 -0.450  0.000 -0.432 -0.000
+      -0.121  0.453 -0.000  0.837 -0.000 -0.281 -0.000
+     occupation matrix ns (before diag.):
+       0.995  0.000 -0.000  0.000 -0.002 -0.000  0.000
+       0.000  0.983 -0.013  0.000  0.000  0.010 -0.001
+      -0.000 -0.013  0.982 -0.000 -0.000  0.005 -0.004
+       0.000  0.000 -0.000  0.999  0.001  0.000  0.000
+      -0.002  0.000 -0.000  0.001  0.995  0.000 -0.000
+      -0.000  0.010  0.005  0.000  0.000  0.988  0.001
+       0.000 -0.001 -0.004  0.000 -0.000  0.001  0.992
+
+     Number of occupied Hubbard levels =   13.9761
+
+     negative rho (up, down):  3.558E-06 3.541E-06
+
+     HUBBARD ENERGY =    0.0524  (Ry)
+
+     total cpu time spent up to now is       14.2 secs
+
+     total energy              =   -1944.16289715 Ry
+     estimated scf accuracy    <       4.42794247 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    14.47 Bohr mag/cell
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  4.10E-03,  avg # of iterations =  1.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96066  0.06434  7.02499
+     Atomic magnetic moment for atom   1 =   6.89632
+     SPIN  1
+     eigenvalues:
+       0.982  0.990  0.995  0.997  0.998  0.998  0.999
+     eigenvectors (columns):
+      -0.000  0.000  0.000  0.412  0.000 -0.910 -0.055
+       0.615  0.058  0.364  0.000  0.697  0.000 -0.000
+      -0.297  0.581 -0.562  0.000  0.507  0.000 -0.000
+      -0.000  0.000 -0.000 -0.167  0.000 -0.135  0.977
+       0.000  0.000 -0.000 -0.896  0.000 -0.393 -0.207
+      -0.722 -0.306  0.450  0.000  0.427  0.000 -0.000
+      -0.111  0.752  0.590 -0.000 -0.272 -0.000  0.000
+     occupation matrix ns (before diag.):
+       0.998  0.000 -0.000  0.000  0.000 -0.000  0.000
+       0.000  0.992  0.003  0.000  0.000  0.007  0.000
+      -0.000  0.003  0.993 -0.000 -0.000 -0.001 -0.003
+       0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.997  0.000 -0.000
+      -0.000  0.007 -0.001  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.004  0.005  0.005  0.006  0.008  0.014  0.021
+     eigenvectors (columns):
+       0.000  0.572  0.808  0.000 -0.000  0.140 -0.000
+       0.734 -0.000 -0.000 -0.063 -0.239 -0.000 -0.633
+       0.378  0.000 -0.000 -0.233 -0.581  0.000  0.682
+       0.000  0.751 -0.585  0.000  0.000  0.307 -0.000
+      -0.000 -0.330  0.070 -0.000 -0.000  0.941 -0.000
+       0.546 -0.000  0.000 -0.010  0.764 -0.000  0.345
+       0.144 -0.000 -0.000  0.970 -0.147  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.006  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.011 -0.007  0.000  0.000 -0.005 -0.001
+      -0.000 -0.007  0.014 -0.000 -0.000  0.002  0.001
+       0.000  0.000 -0.000  0.006  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.013  0.000  0.000
+      -0.000 -0.005  0.002  0.000  0.000  0.009  0.000
+       0.000 -0.001  0.001  0.000  0.000  0.000  0.006
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.06434  6.96066  7.02499
+     Atomic magnetic moment for atom   2 =  -6.89632
+     SPIN  1
+     eigenvalues:
+       0.004  0.005  0.005  0.006  0.008  0.014  0.021
+     eigenvectors (columns):
+       0.000  0.572  0.808 -0.000 -0.000 -0.140 -0.000
+      -0.734  0.000 -0.000 -0.063 -0.239  0.000  0.633
+       0.378  0.000  0.000  0.233  0.581 -0.000  0.682
+       0.000  0.751 -0.585 -0.000  0.000 -0.307 -0.000
+       0.000  0.330 -0.070 -0.000 -0.000  0.941  0.000
+      -0.546  0.000  0.000 -0.010  0.764  0.000 -0.345
+       0.144 -0.000 -0.000 -0.970  0.147  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.006 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.011  0.007 -0.000  0.000 -0.005  0.001
+      -0.000  0.007  0.014 -0.000 -0.000 -0.002  0.001
+       0.000 -0.000 -0.000  0.006 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.013  0.000  0.000
+      -0.000 -0.005 -0.002  0.000  0.000  0.009 -0.000
+      -0.000  0.001  0.001 -0.000  0.000 -0.000  0.006
+     SPIN  2
+     eigenvalues:
+       0.982  0.990  0.995  0.997  0.998  0.998  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000  0.412 -0.000 -0.910 -0.055
+      -0.615 -0.058  0.364 -0.000 -0.697  0.000  0.000
+      -0.297  0.581  0.562  0.000  0.507  0.000 -0.000
+      -0.000  0.000  0.000 -0.167  0.000 -0.135  0.977
+      -0.000 -0.000 -0.000  0.896 -0.000  0.393  0.207
+       0.722  0.306  0.450 -0.000 -0.427  0.000  0.000
+      -0.111  0.752 -0.590 -0.000 -0.272 -0.000  0.000
+     occupation matrix ns (before diag.):
+       0.998  0.000 -0.000  0.000 -0.000 -0.000  0.000
+       0.000  0.992 -0.003  0.000  0.000  0.007 -0.000
+      -0.000 -0.003  0.993 -0.000 -0.000  0.001 -0.003
+       0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.997  0.000 -0.000
+      -0.000  0.007  0.001  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0500
+
+     negative rho (up, down):  1.756E-07 1.807E-07
+
+     HUBBARD ENERGY =    0.0470  (Ry)
+
+     total cpu time spent up to now is       22.1 secs
+
+     total energy              =   -1943.74984795 Ry
+     estimated scf accuracy    <       2.23845428 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    14.57 Bohr mag/cell
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  2.07E-03,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96595  0.08783  7.05378
+     Atomic magnetic moment for atom   1 =   6.87812
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.111  0.990 -0.085
+       0.550  0.014  0.498 -0.671 -0.000 -0.000 -0.000
+      -0.087  0.490 -0.667 -0.555 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.083  0.095  0.992
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.093
+      -0.830 -0.089  0.377 -0.402 -0.000 -0.000 -0.000
+      -0.045  0.867  0.407  0.283  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.006  0.000
+      -0.000  0.001  0.995 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.006 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.008  0.008  0.011  0.020  0.029
+     eigenvectors (columns):
+      -0.000 -0.158 -0.982  0.000 -0.000  0.099 -0.000
+      -0.750 -0.000  0.000 -0.015 -0.242 -0.000 -0.615
+      -0.412 -0.000 -0.000 -0.204 -0.528  0.000  0.714
+       0.000 -0.939  0.181  0.000  0.000  0.294 -0.000
+       0.000  0.306  0.047 -0.000 -0.000  0.951 -0.000
+      -0.513 -0.000 -0.000  0.050  0.799 -0.000  0.310
+      -0.071  0.000  0.000  0.978 -0.155  0.000  0.124
+     occupation matrix ns (before diag.):
+       0.008  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.019 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.018  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.009
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08783  6.96595  7.05378
+     Atomic magnetic moment for atom   2 =  -6.87812
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.008  0.008  0.011  0.020  0.029
+     eigenvectors (columns):
+      -0.000 -0.158  0.982  0.000 -0.000 -0.099 -0.000
+       0.750 -0.000 -0.000  0.015 -0.242  0.000  0.615
+      -0.412  0.000  0.000 -0.204  0.528  0.000  0.714
+      -0.000 -0.939 -0.181  0.000  0.000 -0.294 -0.000
+      -0.000 -0.306  0.047  0.000 -0.000  0.951  0.000
+       0.513 -0.000  0.000 -0.050  0.799  0.000 -0.310
+      -0.071  0.000 -0.000  0.978  0.155  0.000  0.124
+     occupation matrix ns (before diag.):
+       0.008 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.019 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.018  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.009
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.111  0.990 -0.085
+      -0.550 -0.014  0.498  0.671  0.000 -0.000 -0.000
+      -0.087  0.490  0.667 -0.555 -0.000 -0.000 -0.000
+       0.000  0.000  0.000  0.000 -0.083  0.095  0.992
+       0.000  0.000 -0.000 -0.000  0.990 -0.103  0.093
+       0.830  0.089  0.377  0.402  0.000 -0.000 -0.000
+      -0.045  0.867 -0.407  0.283  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.006 -0.000
+      -0.000 -0.001  0.995 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.006  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.1076
+
+     HUBBARD ENERGY =    0.0508  (Ry)
+
+     total cpu time spent up to now is       30.3 secs
+
+     total energy              =   -1944.11032656 Ry
+     estimated scf accuracy    <       0.27951826 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    14.73 Bohr mag/cell
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  2.59E-04,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96666  0.08246  7.04912
+     Atomic magnetic moment for atom   1 =   6.88419
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.173  0.982 -0.075
+       0.547  0.015  0.500 -0.671 -0.000 -0.000  0.000
+      -0.079  0.490 -0.670 -0.552 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.091  0.092  0.992
+       0.000  0.000 -0.000  0.000 -0.981  0.165 -0.105
+      -0.832 -0.084  0.370 -0.405 -0.000 -0.000  0.000
+      -0.046  0.868  0.405  0.284  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.006  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.006 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+       0.000  0.221 -0.970  0.000 -0.000  0.101 -0.000
+       0.744 -0.000  0.000 -0.029 -0.237 -0.000 -0.624
+       0.405  0.000  0.000 -0.215 -0.548 -0.000  0.700
+       0.000  0.924  0.241  0.000  0.000  0.297 -0.000
+      -0.000 -0.312  0.028 -0.000 -0.000  0.950 -0.000
+       0.524 -0.000 -0.000  0.041  0.786  0.000  0.325
+       0.089 -0.000  0.000  0.975 -0.161  0.000  0.122
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08246  6.96666  7.04912
+     Atomic magnetic moment for atom   2 =  -6.88419
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000  0.221  0.970  0.000 -0.000 -0.101 -0.000
+       0.744  0.000 -0.000  0.029 -0.237  0.000  0.624
+      -0.405 -0.000  0.000 -0.215  0.548  0.000  0.700
+      -0.000  0.924 -0.241  0.000  0.000 -0.297 -0.000
+      -0.000  0.312  0.028  0.000 -0.000  0.950 -0.000
+       0.524  0.000  0.000 -0.041  0.786  0.000 -0.325
+      -0.089 -0.000 -0.000  0.975  0.161  0.000  0.122
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.173 -0.982  0.075
+      -0.547 -0.015  0.500  0.671  0.000  0.000 -0.000
+      -0.079  0.490  0.670 -0.552 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.091 -0.092 -0.992
+      -0.000  0.000 -0.000 -0.000  0.981  0.165 -0.105
+       0.832  0.084  0.370  0.405  0.000  0.000 -0.000
+      -0.046  0.868 -0.405  0.284  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.006 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.006  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0982
+
+     HUBBARD ENERGY =    0.0524  (Ry)
+
+     total cpu time spent up to now is       38.3 secs
+
+     total energy              =   -1944.11412856 Ry
+     estimated scf accuracy    <       0.17110245 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    14.88 Bohr mag/cell
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.58E-04,  avg # of iterations =  1.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96684  0.08144  7.04828
+     Atomic magnetic moment for atom   1 =   6.88540
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.159  0.985 -0.071
+       0.541  0.012  0.527 -0.655 -0.000 -0.000  0.000
+      -0.069  0.482 -0.656 -0.576 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.089  0.086  0.992
+       0.000  0.000 -0.000  0.000 -0.983  0.151 -0.101
+      -0.837 -0.075  0.375 -0.391 -0.000 -0.000  0.000
+      -0.042  0.873  0.388  0.294  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.256  0.962  0.000 -0.000  0.095 -0.000
+      -0.743  0.000 -0.000 -0.032 -0.236 -0.000 -0.626
+      -0.403 -0.000 -0.000 -0.220 -0.551 -0.000  0.697
+      -0.000 -0.915 -0.273  0.000  0.000  0.299 -0.000
+       0.000  0.313 -0.010 -0.000 -0.000  0.950 -0.000
+      -0.527  0.000  0.000  0.043  0.783  0.000  0.328
+      -0.092  0.000 -0.000  0.974 -0.167  0.000  0.122
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08144  6.96684  7.04828
+     Atomic magnetic moment for atom   2 =  -6.88540
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.256  0.962  0.000 -0.000 -0.095 -0.000
+       0.743 -0.000  0.000  0.032 -0.236  0.000  0.626
+      -0.403  0.000  0.000 -0.220  0.551  0.000  0.697
+      -0.000 -0.915 -0.273 -0.000  0.000 -0.299 -0.000
+      -0.000 -0.313  0.010  0.000 -0.000  0.950 -0.000
+       0.527  0.000  0.000 -0.043  0.783  0.000 -0.328
+      -0.092  0.000 -0.000  0.974  0.167  0.000  0.122
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.159  0.985 -0.071
+      -0.541 -0.012  0.527  0.655  0.000 -0.000  0.000
+      -0.069  0.482  0.656 -0.576 -0.000 -0.000 -0.000
+      -0.000  0.000  0.000 -0.000 -0.089  0.086  0.992
+      -0.000 -0.000 -0.000 -0.000  0.983 -0.151  0.101
+       0.837  0.075  0.375  0.391  0.000 -0.000  0.000
+      -0.042  0.873 -0.388  0.294  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0966
+
+     HUBBARD ENERGY =    0.0511  (Ry)
+
+     total cpu time spent up to now is       46.0 secs
+
+     total energy              =   -1944.08931274 Ry
+     estimated scf accuracy    <       0.13053415 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.08 Bohr mag/cell
+
+     iteration #  6     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.21E-04,  avg # of iterations =  3.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96670  0.08672  7.05342
+     Atomic magnetic moment for atom   1 =   6.87998
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.113  0.991 -0.071
+       0.534  0.009  0.559 -0.634 -0.000 -0.000 -0.000
+      -0.058  0.469 -0.640 -0.606 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.083  0.081  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.107 -0.091
+      -0.843 -0.061  0.384 -0.373 -0.000 -0.000 -0.000
+      -0.034  0.881  0.361  0.303  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.008  0.008  0.011  0.019  0.029
+     eigenvectors (columns):
+      -0.000 -0.208 -0.975  0.000 -0.000  0.079 -0.000
+      -0.749 -0.000  0.000 -0.027 -0.230  0.000 -0.621
+      -0.410 -0.000  0.000 -0.217 -0.539  0.000  0.703
+       0.000 -0.928  0.222  0.000 -0.000  0.299 -0.000
+       0.000  0.309  0.011 -0.000 -0.000  0.951 -0.000
+      -0.514 -0.000  0.000  0.056  0.792  0.000  0.324
+      -0.082  0.000  0.000  0.974 -0.172  0.000  0.121
+     occupation matrix ns (before diag.):
+       0.008  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.015 -0.010  0.000  0.000 -0.006 -0.002
+      -0.000 -0.010  0.019 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.018  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08672  6.96670  7.05342
+     Atomic magnetic moment for atom   2 =  -6.87998
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.008  0.008  0.011  0.019  0.029
+     eigenvectors (columns):
+      -0.000 -0.208  0.975  0.000 -0.000 -0.079 -0.000
+       0.749 -0.000 -0.000  0.027 -0.230  0.000  0.621
+      -0.410  0.000  0.000 -0.217  0.539  0.000  0.703
+      -0.000 -0.928 -0.222  0.000  0.000 -0.299 -0.000
+      -0.000 -0.309  0.011  0.000 -0.000  0.951  0.000
+       0.514 -0.000  0.000 -0.056  0.792  0.000 -0.324
+      -0.082  0.000 -0.000  0.974  0.172  0.000  0.121
+     occupation matrix ns (before diag.):
+       0.008 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.015  0.010 -0.000  0.000 -0.006  0.002
+      -0.000  0.010  0.019 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.018  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.113  0.991 -0.071
+      -0.534 -0.009  0.559  0.634  0.000 -0.000  0.000
+      -0.058  0.469  0.640 -0.606 -0.000 -0.000 -0.000
+      -0.000  0.000  0.000 -0.000 -0.083  0.081  0.993
+      -0.000  0.000 -0.000 -0.000  0.990 -0.107  0.091
+       0.843  0.061  0.384  0.373  0.000 -0.000  0.000
+      -0.034  0.881 -0.361  0.303  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.1068
+
+     HUBBARD ENERGY =    0.0524  (Ry)
+
+     total cpu time spent up to now is       53.9 secs
+
+     total energy              =   -1944.09399957 Ry
+     estimated scf accuracy    <       0.07326449 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.42 Bohr mag/cell
+
+     iteration #  7     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  6.78E-05,  avg # of iterations =  4.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96707  0.08342  7.05048
+     Atomic magnetic moment for atom   1 =   6.88365
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.113  0.991 -0.072
+       0.534  0.009  0.565 -0.629 -0.000 -0.000 -0.000
+      -0.054  0.468 -0.636 -0.611 -0.000 -0.000 -0.000
+      -0.000  0.000  0.000 -0.000 -0.088  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.106 -0.097
+      -0.843 -0.056  0.386 -0.370 -0.000 -0.000 -0.000
+      -0.031  0.882  0.356  0.307  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.000  0.000  0.000  0.005  0.000
+      -0.000  0.000  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.011  0.018  0.028
+     eigenvectors (columns):
+       0.000  0.203  0.976 -0.000 -0.000  0.082 -0.000
+       0.748 -0.000 -0.000  0.035 -0.228 -0.000 -0.623
+       0.404  0.000 -0.000  0.225 -0.547 -0.000  0.698
+       0.000  0.927 -0.218 -0.000 -0.000  0.304 -0.000
+      -0.000 -0.315 -0.015  0.000 -0.000  0.949 -0.000
+       0.518 -0.000  0.000 -0.046  0.787  0.000  0.331
+       0.095 -0.000 -0.000 -0.973 -0.171  0.000  0.123
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08342  6.96707  7.05048
+     Atomic magnetic moment for atom   2 =  -6.88365
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.011  0.018  0.028
+     eigenvectors (columns):
+      -0.000 -0.203  0.976  0.000 -0.000 -0.082 -0.000
+       0.748 -0.000 -0.000  0.035 -0.228 -0.000  0.623
+      -0.404  0.000  0.000 -0.225  0.547  0.000  0.698
+      -0.000 -0.927 -0.218  0.000  0.000 -0.304 -0.000
+      -0.000 -0.315  0.015  0.000 -0.000  0.949  0.000
+       0.518 -0.000  0.000 -0.046  0.787  0.000 -0.331
+      -0.096  0.000 -0.000  0.973  0.171  0.000  0.123
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.113 -0.991  0.072
+      -0.534 -0.009  0.565  0.629  0.000  0.000 -0.000
+      -0.054  0.468  0.636 -0.611 -0.000  0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.088 -0.082 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.106 -0.097
+       0.843  0.056  0.386  0.370  0.000  0.000 -0.000
+      -0.031  0.882 -0.356  0.307  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.1010
+
+     HUBBARD ENERGY =    0.0521  (Ry)
+
+     total cpu time spent up to now is       62.0 secs
+
+     total energy              =   -1944.09227521 Ry
+     estimated scf accuracy    <       0.05029706 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.66 Bohr mag/cell
+
+     iteration #  8     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  4.66E-05,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96724  0.08382  7.05106
+     Atomic magnetic moment for atom   1 =   6.88341
+     SPIN  1
+     eigenvalues:
+       0.986  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000  0.000  0.096  0.993 -0.075
+       0.528  0.007  0.611  0.590 -0.000 -0.000  0.000
+      -0.041  0.459 -0.601  0.653 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000 -0.000 -0.078  0.082  0.994
+       0.000  0.000 -0.000 -0.000 -0.992  0.089 -0.085
+      -0.848 -0.043  0.401  0.345 -0.000 -0.000  0.000
+      -0.024  0.887  0.325 -0.326  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.000  0.000  0.000  0.005  0.000
+      -0.000  0.000  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.011  0.018  0.028
+     eigenvectors (columns):
+      -0.000 -0.200  0.977  0.000 -0.000  0.080 -0.000
+      -0.747  0.000 -0.000 -0.031 -0.230  0.000 -0.623
+      -0.404 -0.000  0.000 -0.227 -0.547  0.000  0.697
+      -0.000 -0.928 -0.215  0.000  0.000  0.305 -0.000
+       0.000  0.315 -0.013 -0.000 -0.000  0.949 -0.000
+      -0.520  0.000  0.000  0.052  0.785 -0.000  0.332
+      -0.090  0.000 -0.000  0.972 -0.177  0.000  0.125
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08382  6.96724  7.05106
+     Atomic magnetic moment for atom   2 =  -6.88341
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.011  0.018  0.028
+     eigenvectors (columns):
+      -0.000 -0.200  0.977  0.000 -0.000 -0.080 -0.000
+       0.747 -0.000 -0.000  0.031 -0.230  0.000  0.623
+      -0.404  0.000  0.000 -0.227  0.547  0.000  0.697
+      -0.000 -0.928 -0.215 -0.000  0.000 -0.305 -0.000
+      -0.000 -0.315  0.014  0.000 -0.000  0.949 -0.000
+       0.520 -0.000  0.000 -0.052  0.785  0.000 -0.332
+      -0.090  0.000 -0.000  0.972  0.177  0.000  0.125
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.986  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000 -0.000 -0.000  0.096 -0.993  0.075
+      -0.528 -0.007 -0.611  0.590  0.000  0.000  0.000
+      -0.041  0.459 -0.601 -0.653 -0.000  0.000  0.000
+       0.000  0.000 -0.000  0.000 -0.078 -0.082 -0.994
+      -0.000 -0.000  0.000 -0.000  0.992  0.089 -0.085
+       0.848  0.043 -0.401  0.345  0.000  0.000  0.000
+      -0.024  0.887  0.325  0.326  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.1021
+
+     HUBBARD ENERGY =    0.0503  (Ry)
+
+     total cpu time spent up to now is       70.1 secs
+
+     total energy              =   -1944.08870147 Ry
+     estimated scf accuracy    <       0.03403520 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.78 Bohr mag/cell
+
+     iteration #  9     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.15E-05,  avg # of iterations =  4.5
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96704  0.08650  7.05355
+     Atomic magnetic moment for atom   1 =   6.88054
+     SPIN  1
+     eigenvalues:
+       0.986  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000  0.000  0.089  0.993 -0.075
+       0.527  0.008  0.620  0.582 -0.000 -0.000  0.000
+      -0.042  0.457 -0.592  0.663 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000 -0.000 -0.073  0.082  0.994
+       0.000  0.000 -0.000 -0.000 -0.993  0.083 -0.080
+      -0.848 -0.044  0.405  0.338 -0.000 -0.000  0.000
+      -0.025  0.888  0.319 -0.329  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.000  0.000  0.000  0.005  0.000
+      -0.000  0.000  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.008  0.008  0.011  0.019  0.029
+     eigenvectors (columns):
+      -0.000 -0.197  0.977  0.000 -0.000  0.078 -0.000
+      -0.749  0.000 -0.000 -0.024 -0.228  0.000 -0.622
+      -0.409 -0.000 -0.000 -0.222 -0.542 -0.000  0.700
+      -0.000 -0.929 -0.211  0.000  0.000  0.303 -0.000
+       0.000  0.313 -0.012 -0.000 -0.000  0.950 -0.000
+      -0.515  0.000  0.000  0.058  0.790  0.000  0.328
+      -0.081  0.000 -0.000  0.973 -0.176  0.000  0.125
+     occupation matrix ns (before diag.):
+       0.008  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.015 -0.010  0.000  0.000 -0.006 -0.002
+      -0.000 -0.010  0.019 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.018  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08650  6.96704  7.05355
+     Atomic magnetic moment for atom   2 =  -6.88054
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.008  0.008  0.011  0.019  0.029
+     eigenvectors (columns):
+      -0.000 -0.197  0.977  0.000 -0.000 -0.078 -0.000
+       0.749 -0.000 -0.000  0.024 -0.228 -0.000  0.622
+      -0.409  0.000  0.000 -0.222  0.542  0.000  0.700
+      -0.000 -0.929 -0.211  0.000  0.000 -0.303 -0.000
+      -0.000 -0.313  0.012  0.000 -0.000  0.950  0.000
+       0.515 -0.000  0.000 -0.058  0.790  0.000 -0.328
+      -0.081  0.000 -0.000  0.973  0.176  0.000  0.125
+     occupation matrix ns (before diag.):
+       0.008 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.015  0.010 -0.000  0.000 -0.006  0.002
+      -0.000  0.010  0.019 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.018  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.986  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000 -0.000 -0.000  0.089  0.993  0.075
+      -0.527 -0.008 -0.620  0.582  0.000 -0.000 -0.000
+      -0.042  0.457 -0.592 -0.663 -0.000 -0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.073  0.082 -0.994
+      -0.000 -0.000  0.000 -0.000  0.993 -0.083 -0.080
+       0.848  0.044 -0.405  0.338  0.000 -0.000 -0.000
+      -0.025  0.888  0.319  0.329  0.000  0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.1071
+
+     negative rho (up, down):  2.287E-03 2.287E-03
+
+     HUBBARD ENERGY =    0.0511  (Ry)
+
+     total cpu time spent up to now is       80.1 secs
+
+     total energy              =   -1944.08609284 Ry
+     estimated scf accuracy    <       0.02669410 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.78 Bohr mag/cell
+
+     iteration # 10     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  2.47E-05,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96682  0.08141  7.04823
+     Atomic magnetic moment for atom   1 =   6.88542
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.117  0.991 -0.072
+       0.534  0.010  0.566 -0.628 -0.000 -0.000 -0.000
+      -0.059  0.466 -0.634 -0.614 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.090  0.083  0.992
+       0.000  0.000 -0.000  0.000 -0.989  0.109 -0.099
+      -0.843 -0.061  0.389 -0.367 -0.000 -0.000 -0.000
+      -0.033  0.883  0.355  0.306  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.230  0.969  0.000 -0.000  0.085 -0.000
+      -0.749  0.000 -0.000 -0.028 -0.227  0.000 -0.622
+      -0.404 -0.000 -0.000 -0.226 -0.548 -0.000  0.697
+      -0.000 -0.920 -0.245  0.000 -0.000  0.306 -0.000
+       0.000  0.318 -0.008 -0.000 -0.000  0.948  0.000
+      -0.518  0.000  0.000  0.049  0.786  0.000  0.334
+      -0.090  0.000 -0.000  0.973 -0.173  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08141  6.96682  7.04823
+     Atomic magnetic moment for atom   2 =  -6.88542
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+       0.000  0.230 -0.969 -0.000 -0.000 -0.085 -0.000
+      -0.749 -0.000  0.000 -0.028 -0.227  0.000  0.622
+       0.404  0.000 -0.000  0.226  0.548  0.000  0.697
+      -0.000  0.920  0.245  0.000  0.000 -0.306 -0.000
+       0.000  0.318 -0.008 -0.000 -0.000  0.948 -0.000
+      -0.518 -0.000 -0.000  0.049  0.786  0.000 -0.334
+       0.090 -0.000  0.000 -0.973  0.173  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000  0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000  0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.117 -0.991  0.072
+      -0.534 -0.010  0.566  0.628  0.000  0.000 -0.000
+      -0.059  0.466  0.634 -0.614 -0.000  0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.090 -0.083 -0.992
+      -0.000  0.000 -0.000 -0.000  0.989  0.109 -0.099
+       0.843  0.061  0.389  0.367  0.000  0.000 -0.000
+      -0.033  0.883 -0.355  0.306  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0965
+
+     negative rho (up, down):  1.353E-02 1.353E-02
+
+     HUBBARD ENERGY =    0.0510  (Ry)
+
+     total cpu time spent up to now is       89.3 secs
+
+     total energy              =   -1944.08686378 Ry
+     estimated scf accuracy    <       0.01206965 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.73 Bohr mag/cell
+
+     iteration # 11     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     c_bands:  1 eigenvalues not converged
+     c_bands:  2 eigenvalues not converged
+     ethr =  1.12E-05,  avg # of iterations = 17.5
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96671  0.07895  7.04567
+     Atomic magnetic moment for atom   1 =   6.88776
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.121  0.990 -0.073
+       0.537  0.011  0.549 -0.641 -0.000 -0.000 -0.000
+      -0.066  0.470 -0.644 -0.600 -0.000 -0.000 -0.000
+      -0.000  0.000  0.000 -0.000 -0.099  0.085  0.991
+       0.000  0.000 -0.000  0.000 -0.988  0.113 -0.108
+      -0.840 -0.068  0.386 -0.375 -0.000 -0.000 -0.000
+      -0.036  0.880  0.367  0.299  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.007  0.010  0.017  0.026
+     eigenvectors (columns):
+      -0.000 -0.254 -0.963  0.000 -0.000  0.088 -0.000
+      -0.748 -0.000  0.000 -0.030 -0.227 -0.000 -0.622
+      -0.402 -0.000  0.000 -0.229 -0.551 -0.000  0.695
+       0.000 -0.913  0.268 -0.000 -0.000  0.308 -0.000
+      -0.000  0.320  0.002 -0.000 -0.000  0.947 -0.000
+      -0.519 -0.000  0.000  0.047  0.784  0.000  0.336
+      -0.092  0.000  0.000  0.972 -0.175  0.000  0.128
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.013 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.007  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.07895  6.96671  7.04567
+     Atomic magnetic moment for atom   2 =  -6.88776
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.007  0.010  0.017  0.026
+     eigenvectors (columns):
+       0.000 -0.254  0.963  0.000 -0.000 -0.088 -0.000
+       0.748  0.000 -0.000  0.030 -0.227 -0.000  0.622
+      -0.402 -0.000  0.000 -0.229  0.551 -0.000  0.695
+       0.000 -0.913 -0.268 -0.000  0.000 -0.308 -0.000
+       0.000 -0.320  0.002  0.000  0.000  0.947  0.000
+       0.519 -0.000  0.000 -0.047  0.784 -0.000 -0.336
+      -0.092  0.000 -0.000  0.972  0.175  0.000  0.128
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.013  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.007 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.121  0.990 -0.073
+      -0.537 -0.011  0.549  0.641  0.000 -0.000  0.000
+      -0.066  0.470  0.644 -0.600 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.099  0.085  0.991
+       0.000  0.000 -0.000 -0.000  0.988 -0.113  0.108
+       0.840  0.068  0.386  0.375  0.000 -0.000  0.000
+      -0.036  0.880 -0.367  0.299  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0913
+
+     negative rho (up, down):  1.404E-03 1.404E-03
+
+     HUBBARD ENERGY =    0.0482  (Ry)
+
+     total cpu time spent up to now is      101.4 secs
+
+     total energy              =   -1944.08335898 Ry
+     estimated scf accuracy    <       0.01173493 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.72 Bohr mag/cell
+
+     iteration # 12     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.09E-05,  avg # of iterations = 15.5
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96658  0.08177  7.04836
+     Atomic magnetic moment for atom   1 =   6.88481
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.997  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.107  0.992 -0.072
+       0.531  0.009  0.576 -0.621 -0.000 -0.000  0.000
+      -0.056  0.463 -0.628 -0.623 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.083  0.081  0.993
+      -0.000  0.000 -0.000  0.000 -0.991  0.101 -0.091
+      -0.845 -0.059  0.390 -0.361 -0.000 -0.000  0.000
+      -0.032  0.884  0.349  0.309  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.000  0.000  0.000  0.005  0.000
+      -0.000  0.000  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.011  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.233 -0.969  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.026 -0.229  0.000 -0.623
+      -0.405 -0.000  0.000 -0.225 -0.548 -0.000  0.696
+       0.000 -0.920  0.247  0.000 -0.000  0.306 -0.000
+       0.000  0.317  0.005 -0.000 -0.000  0.949 -0.000
+      -0.520 -0.000  0.000  0.055  0.785  0.000  0.333
+      -0.084  0.000  0.000  0.972 -0.178  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08177  6.96658  7.04836
+     Atomic magnetic moment for atom   2 =  -6.88481
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.011  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.233  0.969  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.026 -0.229 -0.000  0.623
+      -0.405  0.000  0.000 -0.225  0.548  0.000  0.696
+      -0.000 -0.920 -0.247  0.000  0.000 -0.306 -0.000
+      -0.000 -0.317  0.005  0.000 -0.000  0.949 -0.000
+       0.520 -0.000  0.000 -0.055  0.785  0.000 -0.333
+      -0.084  0.000 -0.000  0.972  0.178  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.997  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.107 -0.992  0.072
+      -0.531 -0.009  0.576  0.621  0.000  0.000 -0.000
+      -0.056  0.463  0.628 -0.624 -0.000  0.000  0.000
+       0.000  0.000  0.000 -0.000 -0.083 -0.081 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.991  0.101 -0.091
+       0.845  0.059  0.391  0.361  0.000  0.000 -0.000
+      -0.032  0.884 -0.349  0.309  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0967
+
+     negative rho (up, down):  1.641E-02 1.640E-02
+
+     HUBBARD ENERGY =    0.0475  (Ry)
+
+     total cpu time spent up to now is      112.3 secs
+
+     total energy              =   -1944.08340521 Ry
+     estimated scf accuracy    <       0.00615780 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.66 Bohr mag/cell
+
+     iteration # 13     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  5.70E-06,  avg # of iterations = 11.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96643  0.08048  7.04691
+     Atomic magnetic moment for atom   1 =   6.88595
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.997  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.115  0.991 -0.070
+       0.533  0.010  0.561 -0.633 -0.000 -0.000  0.000
+      -0.062  0.466 -0.637 -0.611 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.087  0.081  0.993
+      -0.000  0.000 -0.000  0.000 -0.990  0.108 -0.096
+      -0.843 -0.065  0.387 -0.368 -0.000 -0.000  0.000
+      -0.035  0.882  0.359  0.302  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.007  0.010  0.017  0.027
+     eigenvectors (columns):
+      -0.000 -0.240  0.967  0.000 -0.000  0.084 -0.000
+      -0.747  0.000 -0.000 -0.026 -0.229 -0.000 -0.623
+      -0.403  0.000 -0.000 -0.226 -0.550 -0.000  0.695
+      -0.000 -0.917 -0.255  0.000  0.000  0.306 -0.000
+       0.000  0.318 -0.003 -0.000 -0.000  0.948 -0.000
+      -0.521  0.000  0.000  0.054  0.783  0.000  0.335
+      -0.084  0.000 -0.000  0.972 -0.178  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.007  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08048  6.96643  7.04691
+     Atomic magnetic moment for atom   2 =  -6.88595
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.007  0.010  0.017  0.027
+     eigenvectors (columns):
+      -0.000 -0.240  0.967  0.000 -0.000 -0.084 -0.000
+       0.747 -0.000 -0.000  0.026 -0.229  0.000  0.623
+      -0.403  0.000  0.000 -0.226  0.550  0.000  0.695
+      -0.000 -0.917 -0.255  0.000  0.000 -0.307 -0.000
+      -0.000 -0.318  0.003  0.000 -0.000  0.948  0.000
+       0.521 -0.000  0.000 -0.054  0.783  0.000 -0.335
+      -0.085  0.000 -0.000  0.972  0.178  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.007 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.997  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.115 -0.991  0.070
+      -0.533 -0.010  0.561  0.632  0.000  0.000 -0.000
+      -0.062  0.466  0.637 -0.611 -0.000  0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.087 -0.081 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.108 -0.096
+       0.843  0.065  0.387  0.368  0.000  0.000 -0.000
+      -0.035  0.882 -0.359  0.302  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0938
+
+     negative rho (up, down):  1.714E-02 1.714E-02
+
+     HUBBARD ENERGY =    0.0489  (Ry)
+
+     total cpu time spent up to now is      123.2 secs
+
+     total energy              =   -1944.08235407 Ry
+     estimated scf accuracy    <       0.00345937 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.64 Bohr mag/cell
+
+     iteration # 14     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.20E-06,  avg # of iterations = 13.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96660  0.08164  7.04824
+     Atomic magnetic moment for atom   1 =   6.88496
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.118  0.990 -0.072
+       0.537  0.010  0.545 -0.644 -0.000 -0.000  0.000
+      -0.068  0.470 -0.647 -0.596 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.094  0.083  0.992
+       0.000  0.000 -0.000  0.000 -0.988  0.111 -0.103
+      -0.840 -0.070  0.384 -0.376 -0.000 -0.000  0.000
+      -0.036  0.880  0.370  0.296  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.237 -0.968  0.000 -0.000  0.083 -0.000
+      -0.750 -0.000  0.000 -0.025 -0.227 -0.000 -0.621
+      -0.406 -0.000  0.000 -0.223 -0.546  0.000  0.698
+       0.000 -0.918  0.251  0.000  0.000  0.306 -0.000
+      -0.000  0.317  0.004 -0.000  0.000  0.948 -0.000
+      -0.516  0.000  0.000  0.053  0.788 -0.000  0.333
+      -0.084  0.000  0.000  0.973 -0.174  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08165  6.96660  7.04824
+     Atomic magnetic moment for atom   2 =  -6.88495
+     SPIN  1
+     eigenvalues:
+       0.005  0.007  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.237  0.968  0.000 -0.000 -0.083 -0.000
+       0.750 -0.000 -0.000  0.025 -0.227  0.000  0.621
+      -0.406  0.000  0.000 -0.223  0.546 -0.000  0.698
+      -0.000 -0.918 -0.251 -0.000  0.000 -0.306 -0.000
+      -0.000 -0.317  0.004  0.000 -0.000  0.948  0.000
+       0.516 -0.000  0.000 -0.053  0.788  0.000 -0.333
+      -0.084  0.000 -0.000  0.973  0.174  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.119 -0.990  0.071
+      -0.537 -0.010  0.545  0.644  0.000  0.000 -0.000
+      -0.068  0.470  0.647 -0.596 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.095 -0.083 -0.992
+      -0.000 -0.000 -0.000 -0.000  0.988  0.111 -0.103
+       0.840  0.070  0.384  0.376  0.000  0.000 -0.000
+      -0.036  0.880 -0.370  0.296  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0965
+
+     negative rho (up, down):  1.091E-02 1.091E-02
+
+     HUBBARD ENERGY =    0.0501  (Ry)
+
+     total cpu time spent up to now is      134.5 secs
+
+     total energy              =   -1944.08248103 Ry
+     estimated scf accuracy    <       0.00576149 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.64 Bohr mag/cell
+
+     iteration # 15     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.20E-06,  avg # of iterations =  3.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96688  0.08141  7.04829
+     Atomic magnetic moment for atom   1 =   6.88546
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.114  0.991 -0.073
+       0.535  0.010  0.556 -0.636 -0.000 -0.000 -0.000
+      -0.061  0.468 -0.642 -0.605 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.092  0.084  0.992
+       0.000  0.000 -0.000  0.000 -0.989  0.106 -0.101
+      -0.842 -0.062  0.385 -0.373 -0.000 -0.000 -0.000
+      -0.033  0.881  0.362  0.302  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748  0.000  0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548  0.000  0.697
+       0.000 -0.917  0.255  0.000  0.000  0.306 -0.000
+       0.000  0.317  0.002 -0.000 -0.000  0.948 -0.000
+      -0.519  0.000  0.000  0.053  0.785 -0.000  0.334
+      -0.086  0.000  0.000  0.972 -0.177  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08141  6.96688  7.04829
+     Atomic magnetic moment for atom   2 =  -6.88546
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228 -0.000  0.622
+      -0.404  0.000  0.000 -0.226  0.548  0.000  0.697
+      -0.000 -0.917 -0.255 -0.000  0.000 -0.306 -0.000
+      -0.000 -0.317  0.002  0.000 -0.000  0.948 -0.000
+       0.519 -0.000  0.000 -0.053  0.785  0.000 -0.334
+      -0.086  0.000 -0.000  0.972  0.176  0.000  0.126
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.114 -0.991  0.073
+      -0.535 -0.010  0.556  0.636  0.000  0.000 -0.000
+      -0.061  0.468  0.642 -0.605 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.092 -0.084 -0.992
+      -0.000  0.000 -0.000 -0.000  0.989  0.106 -0.101
+       0.842  0.062  0.385  0.373  0.000  0.000 -0.000
+      -0.033  0.881 -0.362  0.302  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0966
+
+     negative rho (up, down):  4.911E-03 4.911E-03
+
+     HUBBARD ENERGY =    0.0505  (Ry)
+
+     total cpu time spent up to now is      144.0 secs
+
+     total energy              =   -1944.08195850 Ry
+     estimated scf accuracy    <       0.00151921 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.68 Bohr mag/cell
+
+     iteration # 16     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.41E-06,  avg # of iterations = 14.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96689  0.08118  7.04808
+     Atomic magnetic moment for atom   1 =   6.88571
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.109  0.991 -0.073
+       0.533  0.009  0.568 -0.627 -0.000 -0.000 -0.000
+      -0.056  0.465 -0.634 -0.615 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000  0.000 -0.088  0.083  0.993
+      -0.000  0.000 -0.000  0.000 -0.990  0.102 -0.096
+      -0.844 -0.058  0.388 -0.367 -0.000 -0.000 -0.000
+      -0.031  0.883  0.354  0.306  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.000  0.000  0.000  0.005  0.000
+      -0.000  0.000  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.242 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.229  0.000 -0.623
+      -0.403 -0.000  0.000 -0.227 -0.549  0.000  0.696
+       0.000 -0.917  0.256  0.000 -0.000  0.307 -0.000
+       0.000  0.318  0.002 -0.000 -0.000  0.948 -0.000
+      -0.520 -0.000  0.000  0.053  0.784  0.000  0.334
+      -0.087  0.000  0.000  0.972 -0.177  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08118  6.96689  7.04808
+     Atomic magnetic moment for atom   2 =  -6.88571
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.242  0.967  0.000 -0.000 -0.083 -0.000
+       0.748  0.000 -0.000  0.027 -0.229  0.000  0.623
+      -0.403 -0.000  0.000 -0.227  0.549 -0.000  0.696
+       0.000 -0.917 -0.256 -0.000  0.000 -0.307 -0.000
+       0.000 -0.318  0.002  0.000 -0.000  0.948  0.000
+       0.520  0.000  0.000 -0.053  0.784  0.000 -0.334
+      -0.087  0.000 -0.000  0.972  0.177  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.110 -0.991  0.073
+      -0.533 -0.009  0.568  0.627  0.000  0.000 -0.000
+      -0.056  0.465  0.634 -0.615 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.088 -0.083 -0.993
+      -0.000  0.000 -0.000 -0.000  0.990  0.102 -0.097
+       0.844  0.058  0.388  0.367  0.000  0.000 -0.000
+      -0.031  0.883 -0.354  0.306  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0962
+
+     negative rho (up, down):  5.456E-03 5.456E-03
+
+     HUBBARD ENERGY =    0.0499  (Ry)
+
+     total cpu time spent up to now is      154.9 secs
+
+     total energy              =   -1944.08236230 Ry
+     estimated scf accuracy    <       0.00061311 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.70 Bohr mag/cell
+
+     iteration # 17     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  5.68E-07,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96678  0.08142  7.04820
+     Atomic magnetic moment for atom   1 =   6.88535
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.109  0.991 -0.073
+       0.533  0.009  0.567 -0.628 -0.000 -0.000 -0.000
+      -0.058  0.465 -0.635 -0.614 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.088  0.083  0.993
+      -0.000  0.000 -0.000  0.000 -0.990  0.102 -0.096
+      -0.843 -0.060  0.388 -0.367 -0.000 -0.000 -0.000
+      -0.032  0.883  0.355  0.306  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.000  0.000  0.000  0.005  0.000
+      -0.000  0.000  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.240 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548  0.000  0.696
+       0.000 -0.918  0.254  0.000  0.000  0.306 -0.000
+       0.000  0.317  0.003 -0.000 -0.000  0.948 -0.000
+      -0.519  0.000  0.000  0.053  0.785 -0.000  0.334
+      -0.086  0.000  0.000  0.972 -0.177  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08142  6.96678  7.04820
+     Atomic magnetic moment for atom   2 =  -6.88536
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.240  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228 -0.000  0.622
+      -0.404  0.000  0.000 -0.226  0.548  0.000  0.696
+       0.000 -0.917 -0.254 -0.000  0.000 -0.306 -0.000
+      -0.000 -0.317  0.003  0.000 -0.000  0.948 -0.000
+       0.519  0.000  0.000 -0.053  0.785  0.000 -0.334
+      -0.086  0.000 -0.000  0.972  0.177  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.109 -0.991  0.073
+      -0.533 -0.009  0.566  0.628  0.000  0.000 -0.000
+      -0.058  0.465  0.635 -0.614 -0.000  0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.088 -0.083 -0.993
+      -0.000  0.000 -0.000 -0.000  0.990  0.102 -0.096
+       0.843  0.060  0.388  0.367  0.000  0.000 -0.000
+      -0.032  0.883 -0.355  0.305  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0964
+
+     negative rho (up, down):  1.104E-03 1.104E-03
+
+     HUBBARD ENERGY =    0.0496  (Ry)
+
+     total cpu time spent up to now is      164.1 secs
+
+     total energy              =   -1944.08238773 Ry
+     estimated scf accuracy    <       0.00014089 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 18     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.30E-07,  avg # of iterations = 15.8
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96673  0.08135  7.04808
+     Atomic magnetic moment for atom   1 =   6.88537
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.110  0.991 -0.072
+       0.533  0.009  0.565 -0.629 -0.000 -0.000  0.000
+      -0.059  0.465 -0.635 -0.613 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.088  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.096
+      -0.843 -0.060  0.388 -0.367 -0.000 -0.000  0.000
+      -0.033  0.883  0.356  0.305  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.240 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548  0.000  0.697
+       0.000 -0.917  0.254  0.000  0.000  0.306 -0.000
+      -0.000  0.317  0.003 -0.000 -0.000  0.948 -0.000
+      -0.519 -0.000  0.000  0.053  0.785 -0.000  0.334
+      -0.086  0.000  0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08136  6.96673  7.04809
+     Atomic magnetic moment for atom   2 =  -6.88537
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.240  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228 -0.000  0.622
+      -0.404  0.000  0.000 -0.226  0.548 -0.000  0.697
+      -0.000 -0.917 -0.254  0.000  0.000 -0.306 -0.000
+      -0.000 -0.317  0.003  0.000 -0.000  0.948  0.000
+       0.519 -0.000  0.000 -0.053  0.785  0.000 -0.334
+      -0.086  0.000 -0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.110 -0.991  0.072
+      -0.533 -0.009  0.565  0.629  0.000  0.000 -0.000
+      -0.058  0.465  0.635 -0.613 -0.000  0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.088 -0.082 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.103 -0.097
+       0.843  0.060  0.388  0.367  0.000  0.000 -0.000
+      -0.033  0.883 -0.356  0.305  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.000  0.000  0.000  0.005 -0.000
+      -0.000 -0.000  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0962
+
+     negative rho (up, down):  4.436E-04 4.436E-04
+
+     HUBBARD ENERGY =    0.0496  (Ry)
+
+     total cpu time spent up to now is      174.8 secs
+
+     total energy              =   -1944.08240366 Ry
+     estimated scf accuracy    <       0.00003652 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.68 Bohr mag/cell
+
+     iteration # 19     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.38E-08,  avg # of iterations =  3.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96674  0.08127  7.04801
+     Atomic magnetic moment for atom   1 =   6.88546
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.110  0.991 -0.072
+       0.533  0.009  0.565 -0.630 -0.000 -0.000  0.000
+      -0.059  0.466 -0.636 -0.613 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.088  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.097
+      -0.843 -0.061  0.388 -0.367 -0.000 -0.000  0.000
+      -0.033  0.883  0.356  0.305  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.240  0.967  0.000 -0.000  0.083 -0.000
+      -0.748  0.000 -0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000 -0.000 -0.226 -0.548  0.000  0.696
+      -0.000 -0.917 -0.254  0.000  0.000  0.306 -0.000
+       0.000  0.318 -0.003 -0.000 -0.000  0.948 -0.000
+      -0.519  0.000  0.000  0.052  0.785  0.000  0.334
+      -0.087  0.000 -0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.018 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08127  6.96674  7.04801
+     Atomic magnetic moment for atom   2 =  -6.88546
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.240  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228  0.000  0.622
+      -0.404  0.000  0.000 -0.226  0.548  0.000  0.696
+      -0.000 -0.917 -0.254 -0.000  0.000 -0.306 -0.000
+      -0.000 -0.318  0.003  0.000 -0.000  0.948 -0.000
+       0.519  0.000  0.000 -0.052  0.785  0.000 -0.334
+      -0.087  0.000 -0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.018 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.110 -0.991  0.072
+      -0.533 -0.009  0.565  0.630  0.000  0.000 -0.000
+      -0.059  0.466  0.636 -0.613 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.088 -0.082 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.103 -0.097
+       0.843  0.061  0.388  0.367  0.000  0.000 -0.000
+      -0.033  0.883 -0.356  0.305  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0960
+
+     negative rho (up, down):  2.972E-04 2.973E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     total cpu time spent up to now is      184.4 secs
+
+     total energy              =   -1944.08240346 Ry
+     estimated scf accuracy    <       0.00001186 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 20     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.10E-08,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96675  0.08122  7.04797
+     Atomic magnetic moment for atom   1 =   6.88553
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.110  0.991 -0.072
+       0.533  0.009  0.565 -0.630 -0.000 -0.000  0.000
+      -0.059  0.466 -0.636 -0.613 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.088  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.097
+      -0.843 -0.061  0.388 -0.367 -0.000 -0.000  0.000
+      -0.033  0.883  0.356  0.305  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.228  0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548  0.000  0.696
+       0.000 -0.917  0.255 -0.000 -0.000  0.307 -0.000
+      -0.000  0.318  0.002 -0.000 -0.000  0.948 -0.000
+      -0.519 -0.000  0.000  0.053  0.785 -0.000  0.334
+      -0.087  0.000  0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.017  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08122  6.96675  7.04797
+     Atomic magnetic moment for atom   2 =  -6.88553
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228  0.000  0.622
+      -0.404  0.000  0.000 -0.226  0.548  0.000  0.696
+      -0.000 -0.917 -0.254 -0.000  0.000 -0.307 -0.000
+      -0.000 -0.318  0.003  0.000 -0.000  0.948 -0.000
+       0.519  0.000  0.000 -0.053  0.785  0.000 -0.334
+      -0.087  0.000 -0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.017  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.110 -0.991  0.072
+      -0.533 -0.009  0.565  0.630  0.000  0.000 -0.000
+      -0.059  0.466  0.636 -0.613 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.088 -0.082 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.103 -0.097
+       0.843  0.061  0.388  0.367  0.000  0.000 -0.000
+      -0.033  0.883 -0.356  0.305  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0959
+
+     negative rho (up, down):  2.402E-04 2.402E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     total cpu time spent up to now is      194.5 secs
+
+     total energy              =   -1944.08240411 Ry
+     estimated scf accuracy    <       0.00000703 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 21     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  6.51E-09,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96675  0.08117  7.04792
+     Atomic magnetic moment for atom   1 =   6.88558
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.111  0.991 -0.072
+       0.534  0.009  0.564 -0.630 -0.000 -0.000  0.000
+      -0.059  0.466 -0.636 -0.612 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.089  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.097
+      -0.843 -0.061  0.388 -0.368 -0.000 -0.000  0.000
+      -0.033  0.883  0.356  0.304  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.228  0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548 -0.000  0.696
+       0.000 -0.917  0.255 -0.000 -0.000  0.307 -0.000
+      -0.000  0.318  0.002 -0.000 -0.000  0.948 -0.000
+      -0.519 -0.000  0.000  0.053  0.785  0.000  0.334
+      -0.087  0.000  0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08117  6.96675  7.04792
+     Atomic magnetic moment for atom   2 =  -6.88558
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+       0.000  0.241 -0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000  0.000  0.027 -0.228  0.000  0.622
+      -0.404  0.000 -0.000 -0.226  0.548 -0.000  0.696
+       0.000  0.917  0.255 -0.000  0.000 -0.307 -0.000
+       0.000  0.318 -0.002 -0.000 -0.000  0.948  0.000
+       0.519 -0.000 -0.000 -0.053  0.785  0.000 -0.334
+      -0.087 -0.000  0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.111 -0.991  0.072
+      -0.534 -0.009  0.564  0.630  0.000  0.000 -0.000
+      -0.059  0.466  0.636 -0.612 -0.000  0.000  0.000
+      -0.000  0.000 -0.000 -0.000 -0.089 -0.082 -0.993
+       0.000  0.000 -0.000 -0.000  0.990  0.103 -0.097
+       0.843  0.061  0.388  0.368  0.000  0.000 -0.000
+      -0.033  0.883 -0.356  0.304  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0958
+
+     negative rho (up, down):  1.959E-04 1.960E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     total cpu time spent up to now is      203.6 secs
+
+     total energy              =   -1944.08240428 Ry
+     estimated scf accuracy    <       0.00000214 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 22     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.98E-09,  avg # of iterations =  3.2
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96675  0.08116  7.04791
+     Atomic magnetic moment for atom   1 =   6.88558
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.111  0.991 -0.072
+       0.534  0.009  0.564 -0.630 -0.000 -0.000  0.000
+      -0.059  0.466 -0.636 -0.612 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.089  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.097
+      -0.843 -0.061  0.388 -0.368 -0.000 -0.000  0.000
+      -0.033  0.883  0.356  0.304  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241  0.967  0.000 -0.000  0.083 -0.000
+      -0.748  0.000 -0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000 -0.000 -0.226 -0.548 -0.000  0.696
+       0.000 -0.917 -0.255  0.000 -0.000  0.307 -0.000
+       0.000  0.318 -0.002 -0.000 -0.000  0.948 -0.000
+      -0.519  0.000 -0.000  0.052  0.785  0.000  0.334
+      -0.087  0.000 -0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08116  6.96675  7.04791
+     Atomic magnetic moment for atom   2 =  -6.88558
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241  0.967  0.000 -0.000 -0.083 -0.000
+       0.748  0.000 -0.000  0.027 -0.228  0.000  0.622
+      -0.404 -0.000  0.000 -0.226  0.548  0.000  0.696
+       0.000 -0.917 -0.255 -0.000  0.000 -0.307 -0.000
+      -0.000 -0.318  0.002  0.000 -0.000  0.948  0.000
+       0.519  0.000  0.000 -0.052  0.785  0.000 -0.334
+      -0.087  0.000 -0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.111  0.991 -0.072
+      -0.534 -0.009  0.564  0.630  0.000 -0.000  0.000
+      -0.059  0.466  0.636 -0.612 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.089  0.082  0.993
+       0.000  0.000 -0.000 -0.000  0.990 -0.103  0.097
+       0.843  0.061  0.388  0.368  0.000 -0.000  0.000
+      -0.033  0.883 -0.356  0.304  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0958
+
+     negative rho (up, down):  1.658E-04 1.658E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     total cpu time spent up to now is      213.0 secs
+
+     total energy              =   -1944.08240426 Ry
+     estimated scf accuracy    <       0.00000046 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 23     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  4.24E-10,  avg # of iterations =  4.5
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96674  0.08115  7.04789
+     Atomic magnetic moment for atom   1 =   6.88560
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.111  0.991 -0.072
+       0.534  0.009  0.564 -0.631 -0.000 -0.000  0.000
+      -0.059  0.466 -0.636 -0.612 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.089  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.104 -0.097
+      -0.843 -0.061  0.387 -0.368 -0.000 -0.000  0.000
+      -0.033  0.883  0.357  0.304  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548 -0.000  0.696
+       0.000 -0.917  0.255  0.000  0.000  0.307 -0.000
+       0.000  0.318  0.003 -0.000 -0.000  0.948 -0.000
+      -0.519  0.000  0.000  0.052  0.785 -0.000  0.334
+      -0.087  0.000  0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08115  6.96674  7.04789
+     Atomic magnetic moment for atom   2 =  -6.88560
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228  0.000  0.622
+      -0.404 -0.000  0.000 -0.226  0.548  0.000  0.696
+       0.000 -0.917 -0.255 -0.000  0.000 -0.307 -0.000
+      -0.000 -0.318  0.003  0.000 -0.000  0.948 -0.000
+       0.519  0.000  0.000 -0.052  0.785  0.000 -0.334
+      -0.087  0.000 -0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.111 -0.991  0.072
+      -0.534 -0.009  0.564  0.631  0.000  0.000 -0.000
+      -0.059  0.466  0.636 -0.612 -0.000  0.000  0.000
+      -0.000  0.000  0.000 -0.000 -0.089 -0.082 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.104 -0.097
+       0.843  0.061  0.387  0.368  0.000  0.000 -0.000
+      -0.033  0.883 -0.357  0.304  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0958
+
+     negative rho (up, down):  1.660E-04 1.660E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     total cpu time spent up to now is      223.1 secs
+
+     total energy              =   -1944.08240441 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 24     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.06E-11,  avg # of iterations =  5.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96675  0.08115  7.04789
+     Atomic magnetic moment for atom   1 =   6.88560
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.111  0.991 -0.072
+       0.534  0.009  0.564 -0.631 -0.000 -0.000 -0.000
+      -0.059  0.466 -0.636 -0.612 -0.000 -0.000 -0.000
+      -0.000  0.000 -0.000 -0.000 -0.089  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.097
+      -0.843 -0.061  0.387 -0.368 -0.000 -0.000 -0.000
+      -0.033  0.883  0.357  0.304  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748 -0.000  0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548 -0.000  0.696
+       0.000 -0.917  0.255  0.000  0.000  0.307 -0.000
+       0.000  0.318  0.003 -0.000 -0.000  0.948 -0.000
+      -0.519 -0.000  0.000  0.052  0.785  0.000  0.334
+      -0.087  0.000  0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08115  6.96675  7.04789
+     Atomic magnetic moment for atom   2 =  -6.88560
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000  0.241 -0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228  0.000  0.622
+      -0.404  0.000 -0.000 -0.226  0.548  0.000  0.696
+       0.000  0.917  0.255 -0.000  0.000 -0.307 -0.000
+      -0.000  0.318 -0.003 -0.000 -0.000  0.948 -0.000
+       0.519 -0.000 -0.000 -0.052  0.785  0.000 -0.334
+      -0.087  0.000  0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.111 -0.991  0.072
+      -0.534 -0.009  0.564  0.631  0.000  0.000  0.000
+      -0.059  0.466  0.636 -0.612 -0.000  0.000  0.000
+       0.000  0.000  0.000 -0.000 -0.089 -0.082 -0.993
+      -0.000 -0.000 -0.000 -0.000  0.990  0.103 -0.097
+       0.843  0.061  0.387  0.368  0.000  0.000  0.000
+      -0.033  0.883 -0.357  0.304  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0958
+
+     negative rho (up, down):  1.674E-04 1.674E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     total cpu time spent up to now is      233.6 secs
+
+     total energy              =   -1944.08240442 Ry
+     estimated scf accuracy    <       0.00000002 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration # 25     ecut=    50.00 Ry     beta= 0.25
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+             0 MiB given to the printing process from OS
+             0 MiB allocation reported by mallinfo(arena+hblkhd)
+             0 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.06E-11,  avg # of iterations =  2.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] (up, down, total) =   6.96675  0.08115  7.04790
+     Atomic magnetic moment for atom   1 =   6.88559
+     SPIN  1
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+      -0.000  0.000 -0.000 -0.000  0.111  0.991 -0.072
+       0.534  0.009  0.564 -0.631 -0.000 -0.000  0.000
+      -0.059  0.466 -0.636 -0.612 -0.000 -0.000 -0.000
+       0.000  0.000 -0.000  0.000 -0.089  0.082  0.993
+       0.000  0.000 -0.000  0.000 -0.990  0.103 -0.097
+      -0.843 -0.061  0.387 -0.368 -0.000 -0.000  0.000
+      -0.033  0.883  0.357  0.304  0.000  0.000  0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000  0.000 -0.000  0.000
+       0.000  0.994  0.001  0.000  0.000  0.005  0.000
+      -0.000  0.001  0.996 -0.000 -0.000 -0.000 -0.003
+      -0.000  0.000 -0.000  0.999 -0.000  0.000  0.000
+       0.000  0.000 -0.000 -0.000  0.998  0.000 -0.000
+      -0.000  0.005 -0.000  0.000  0.000  0.989 -0.000
+       0.000  0.000 -0.003  0.000 -0.000 -0.000  0.992
+     SPIN  2
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241 -0.967  0.000 -0.000  0.083 -0.000
+      -0.748  0.000  0.000 -0.027 -0.228 -0.000 -0.622
+      -0.404 -0.000  0.000 -0.226 -0.548 -0.000  0.696
+       0.000 -0.917  0.255  0.000 -0.000  0.307 -0.000
+       0.000  0.318  0.003 -0.000 -0.000  0.948 -0.000
+      -0.519 -0.000  0.000  0.052  0.785  0.000  0.334
+      -0.087  0.000  0.000  0.972 -0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007  0.000 -0.000  0.000  0.001 -0.000  0.000
+       0.000  0.014 -0.009  0.000  0.000 -0.006 -0.002
+      -0.000 -0.009  0.017 -0.000 -0.000  0.003  0.002
+       0.000  0.000 -0.000  0.008  0.003  0.000  0.000
+       0.001  0.000 -0.000  0.003  0.016  0.000  0.000
+      -0.000 -0.006  0.003  0.000  0.000  0.011  0.000
+       0.000 -0.002  0.002  0.000  0.000  0.000  0.008
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] (up, down, total) =   0.08115  6.96675  7.04790
+     Atomic magnetic moment for atom   2 =  -6.88559
+     SPIN  1
+     eigenvalues:
+       0.005  0.006  0.007  0.008  0.010  0.018  0.027
+     eigenvectors (columns):
+      -0.000 -0.241  0.967  0.000 -0.000 -0.083 -0.000
+       0.748 -0.000 -0.000  0.027 -0.228  0.000  0.622
+      -0.404  0.000  0.000 -0.226  0.548  0.000  0.696
+      -0.000 -0.917 -0.255 -0.000  0.000 -0.307 -0.000
+      -0.000 -0.318  0.003  0.000 -0.000  0.948 -0.000
+       0.519 -0.000  0.000 -0.052  0.785  0.000 -0.334
+      -0.087  0.000 -0.000  0.972  0.176  0.000  0.127
+     occupation matrix ns (before diag.):
+       0.007 -0.000 -0.000  0.000 -0.001 -0.000 -0.000
+      -0.000  0.014  0.009 -0.000  0.000 -0.006  0.002
+      -0.000  0.009  0.017 -0.000 -0.000 -0.003  0.002
+       0.000 -0.000 -0.000  0.008 -0.003  0.000 -0.000
+      -0.001  0.000 -0.000 -0.003  0.016  0.000  0.000
+      -0.000 -0.006 -0.003  0.000  0.000  0.011 -0.000
+      -0.000  0.002  0.002 -0.000  0.000 -0.000  0.008
+     SPIN  2
+     eigenvalues:
+       0.985  0.991  0.997  0.998  0.998  0.999  0.999
+     eigenvectors (columns):
+       0.000  0.000  0.000 -0.000  0.111 -0.991  0.072
+      -0.534 -0.009  0.564  0.631  0.000  0.000 -0.000
+      -0.059  0.466  0.636 -0.612 -0.000  0.000  0.000
+       0.000  0.000  0.000 -0.000 -0.089 -0.082 -0.993
+      -0.000  0.000 -0.000 -0.000  0.990  0.103 -0.097
+       0.843  0.061  0.387  0.368  0.000  0.000 -0.000
+      -0.033  0.883 -0.357  0.304  0.000 -0.000 -0.000
+     occupation matrix ns (before diag.):
+       0.999  0.000 -0.000 -0.000 -0.000 -0.000  0.000
+       0.000  0.994 -0.001  0.000  0.000  0.005 -0.000
+      -0.000 -0.001  0.996 -0.000 -0.000  0.000 -0.003
+      -0.000  0.000 -0.000  0.999  0.000  0.000  0.000
+      -0.000  0.000 -0.000  0.000  0.998  0.000 -0.000
+      -0.000  0.005  0.000  0.000  0.000  0.989  0.000
+       0.000 -0.000 -0.003  0.000 -0.000  0.000  0.992
+
+     Number of occupied Hubbard levels =   14.0958
+
+     negative rho (up, down):  1.702E-04 1.702E-04
+
+     HUBBARD ENERGY =    0.0497  (Ry)
+
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.177)  charge= 13.6203  magn=  6.8341
+     atom   2 (R=0.177)  charge= 13.6203  magn= -6.8341
+     atom   3 (R=0.142)  charge=  0.3378  magn= -0.0005
+     atom   4 (R=0.142)  charge=  0.3378  magn=  0.0005
+     atom   5 (R=0.142)  charge=  0.3378  magn= -0.0005
+     atom   6 (R=0.142)  charge=  0.3378  magn=  0.0005
+     atom   7 (R=0.142)  charge=  5.0794  magn=  0.0387
+     atom   8 (R=0.142)  charge=  5.0794  magn= -0.0387
+     atom   9 (R=0.142)  charge=  5.0559  magn= -0.0438
+     atom  10 (R=0.142)  charge=  5.0559  magn=  0.0438
+     atom  11 (R=0.142)  charge=  4.9754  magn=  0.2357
+     atom  12 (R=0.142)  charge=  4.9754  magn= -0.2357
+     atom  13 (R=0.142)  charge=  4.9754  magn=  0.2357
+     atom  14 (R=0.142)  charge=  4.9754  magn= -0.2357
+     atom  15 (R=0.142)  charge=  5.0559  magn= -0.0438
+     atom  16 (R=0.142)  charge=  5.0559  magn=  0.0438
+
+     total cpu time spent up to now is      243.0 secs
+
+     End of self-consistent calculation
+
+ ------ SPIN UP ------------
+
+
+          k = 0.2500 0.2476 0.0000 ( 24846 PWs)   bands (ev):
+
+   -44.8184 -41.7151 -22.6996 -22.5199 -22.5024 -20.9623 -20.7125 -20.4895
+   -19.1684 -18.5685 -18.5022 -18.3374 -18.2101 -17.9684 -17.8737 -17.8695
+   -17.4338 -17.4335  -8.1264  -7.4271  -7.4156  -7.3539  -7.3172  -7.2736
+    -7.2564  -7.1199  -7.0329  -6.9242  -6.2174  -5.8233  -5.6574  -5.4332
+    -5.3028  -4.9728  -4.9174  -4.8012  -4.6981  -4.3030  -4.1097  -3.8775
+    -3.7482  -3.7477  -3.3970  -3.3025  -3.1651  -3.1196  -3.0087  -2.7696
+    -2.6228  -2.5532  -2.3750  -2.2637  -2.1330  -1.8342  -1.8048   2.8085
+     2.9725   3.3544   3.7304   3.8448   3.9353   3.9555   3.9822   4.0199
+     4.0438   4.0819   4.3208   4.4145   4.4651   4.7531   4.9280   5.1335
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   0.9998   0.6513   0.5335   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.2476 0.0000 ( 24846 PWs)   bands (ev):
+
+   -44.8184 -41.7151 -22.6699 -22.5607 -22.5018 -20.8271 -20.7186 -20.6388
+   -19.1498 -18.5463 -18.4241 -18.2945 -18.2491 -18.0614 -18.0172 -17.6823
+   -17.5541 -17.3567  -8.1054  -7.4914  -7.4221  -7.3349  -7.3339  -7.3034
+    -7.2388  -7.1696  -6.9360  -6.8942  -6.1932  -5.8692  -5.5999  -5.4457
+    -5.3265  -4.9780  -4.9171  -4.8321  -4.7092  -4.2641  -4.1109  -3.8376
+    -3.7651  -3.7459  -3.4308  -3.3588  -3.2242  -3.1213  -2.9281  -2.6880
+    -2.5358  -2.5047  -2.3912  -2.3861  -2.2816  -1.8500  -1.6763   2.7920
+     2.9641   3.3274   3.7692   3.8564   3.9485   3.9669   3.9719   3.9982
+     4.0432   4.0802   4.4254   4.4613   4.4861   4.8147   4.8352   5.1562
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   0.7100   0.1054   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+
+ ------ SPIN DOWN ----------
+
+
+          k = 0.2500 0.2476 0.0000 ( 24846 PWs)   bands (ev):
+
+   -44.8184 -41.7151 -22.6699 -22.5607 -22.5018 -20.8271 -20.7186 -20.6389
+   -19.1498 -18.5463 -18.4240 -18.2945 -18.2491 -18.0614 -18.0172 -17.6823
+   -17.5541 -17.3567  -8.1054  -7.4914  -7.4221  -7.3349  -7.3339  -7.3034
+    -7.2388  -7.1697  -6.9360  -6.8942  -6.1932  -5.8692  -5.5999  -5.4457
+    -5.3265  -4.9780  -4.9171  -4.8321  -4.7092  -4.2641  -4.1109  -3.8376
+    -3.7651  -3.7459  -3.4308  -3.3588  -3.2242  -3.1213  -2.9281  -2.6880
+    -2.5358  -2.5047  -2.3912  -2.3861  -2.2816  -1.8500  -1.6763   2.7920
+     2.9641   3.3274   3.7692   3.8564   3.9485   3.9669   3.9719   3.9982
+     4.0432   4.0802   4.4254   4.4613   4.4861   4.8147   4.8352   5.1560
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   0.7100   0.1054   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+
+          k =-0.2500 0.2476 0.0000 ( 24846 PWs)   bands (ev):
+
+   -44.8184 -41.7151 -22.6996 -22.5199 -22.5024 -20.9623 -20.7125 -20.4895
+   -19.1684 -18.5685 -18.5022 -18.3374 -18.2101 -17.9684 -17.8737 -17.8695
+   -17.4338 -17.4335  -8.1264  -7.4271  -7.4156  -7.3539  -7.3172  -7.2736
+    -7.2564  -7.1199  -7.0329  -6.9242  -6.2174  -5.8233  -5.6574  -5.4332
+    -5.3028  -4.9728  -4.9174  -4.8012  -4.6981  -4.3030  -4.1097  -3.8775
+    -3.7482  -3.7477  -3.3970  -3.3025  -3.1651  -3.1196  -3.0087  -2.7696
+    -2.6228  -2.5532  -2.3750  -2.2637  -2.1330  -1.8342  -1.8048   2.8085
+     2.9725   3.3544   3.7304   3.8448   3.9353   3.9555   3.9822   4.0199
+     4.0438   4.0819   4.3208   4.4145   4.4651   4.7531   4.9280   5.1335
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   0.9998   0.6514   0.5335   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+
+     the Fermi energy is    -1.7967 ev
+
+!    total energy              =   -1944.08240442 Ry
+     total all-electron energy =     -4817.122455 Ry
+     estimated scf accuracy    <          8.7E-09 Ry
+     smearing contrib. (-TS)   =      -0.00914223 Ry
+     internal energy E=F+TS    =   -1944.07326219 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =   -6377.49663243 Ry
+     hartree contribution      =    3226.34085515 Ry
+     xc contribution           =    -132.81787850 Ry
+     ewald contribution        =    2504.74961312 Ry
+     Hubbard energy            =       0.04972536 Ry
+     one-center paw contrib.   =   -1164.89894489 Ry
+      -> PAW hartree energy AE =     361.03399827 Ry
+      -> PAW hartree energy PS =    -342.72667227 Ry
+      -> PAW xc energy AE      =    -994.17848119 Ry
+      -> PAW xc energy PS      =      44.70759276 Ry
+      -> total E_H with PAW    =    3244.64818115 Ry
+      -> total E_XC with PAW   =   -1082.28876693 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     convergence has been achieved in  25 iterations
+
+     Writing all to output data dir stage3/reverse/scratch/film.save/ :
+     XML data file, charge density
+     init_run     :      5.15s CPU      5.75s WALL (       1 calls)
+     electrons    :    193.80s CPU    236.90s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      1.04s CPU      1.21s WALL (       1 calls)
+     wfcinit:atom :      0.00s CPU      0.01s WALL (       4 calls)
+     wfcinit:wfcr :      0.74s CPU      0.88s WALL (       4 calls)
+     potinit      :      2.75s CPU      2.95s WALL (       1 calls)
+     hinit0       :      0.40s CPU      0.52s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :     39.51s CPU     57.03s WALL (      25 calls)
+     sum_band     :     60.51s CPU     67.34s WALL (      25 calls)
+     v_of_rho     :      2.27s CPU      6.03s WALL (      26 calls)
+     v_h          :      0.08s CPU      0.29s WALL (      26 calls)
+     v_xc         :      2.19s CPU      5.74s WALL (      26 calls)
+     newd         :     22.68s CPU     25.47s WALL (      26 calls)
+     PAW_pot      :     67.76s CPU     69.53s WALL (      26 calls)
+     mix_rho      :      4.23s CPU     14.18s WALL (      25 calls)
+
+     Called by c_bands:
+     init_us_2    :      0.44s CPU      0.46s WALL (     208 calls)
+     cegterg      :     37.69s CPU     54.86s WALL (     100 calls)
+
+     Called by sum_band:
+     sum_band:wei :      0.00s CPU      0.00s WALL (      25 calls)
+     sum_band:loo :      4.67s CPU      7.23s WALL (      25 calls)
+     sum_band:buf :      0.04s CPU      0.04s WALL (     100 calls)
+     sum_band:ini :      0.22s CPU      0.22s WALL (     100 calls)
+     sum_band:cal :      1.27s CPU      1.73s WALL (     100 calls)
+     sum_band:bec :      0.01s CPU      0.01s WALL (     100 calls)
+     addusdens    :     55.34s CPU     57.84s WALL (      25 calls)
+     addusd:skk   :      0.04s CPU      0.05s WALL (     100 calls)
+
+     Called by *egterg:
+     cdiaghg      :      2.90s CPU      3.08s WALL (     657 calls)
+     cegterg:over :      2.81s CPU      4.59s WALL (     557 calls)
+     cegterg:upda :      1.70s CPU      1.75s WALL (     557 calls)
+     cegterg:last :      3.21s CPU      3.31s WALL (     206 calls)
+     h_psi        :     23.00s CPU     36.52s WALL (     661 calls)
+     s_psi        :      3.62s CPU      3.75s WALL (     665 calls)
+     g_psi        :      0.04s CPU      0.04s WALL (     557 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      3.73s CPU      5.05s WALL (     661 calls)
+     vloc_psi     :     15.04s CPU     25.97s WALL (     661 calls)
+     add_vuspsi   :      3.50s CPU      3.61s WALL (     661 calls)
+     vhpsi        :      0.64s CPU      1.80s WALL (     661 calls)
+
+     General routines
+     calbec       :      5.54s CPU      8.54s WALL (    1526 calls)
+     fft          :      1.63s CPU      7.45s WALL (     644 calls)
+     ffts         :      2.30s CPU     10.16s WALL (    2904 calls)
+     fftw         :     16.58s CPU     29.56s WALL (   43768 calls)
+     interpolate  :      0.32s CPU      0.87s WALL (      52 calls)
+
+     Parallel routines
+
+     Hubbard U routines
+     new_ns       :      0.15s CPU      0.22s WALL (      25 calls)
+     vhpsi        :      0.64s CPU      1.80s WALL (     661 calls)
+
+     PAW routines
+     PAW_pot      :     67.76s CPU     69.53s WALL (      26 calls)
+     PAW_symme    :      0.02s CPU      0.06s WALL (      51 calls)
+
+     PWSCF        :   3m19.33s CPU   4m 3.22s WALL
+
+
+   This run was terminated on:  20: 0:44  20Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG

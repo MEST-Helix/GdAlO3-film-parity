@@ -1,0 +1,1 @@
+{'case': 'Al7-parallel-relax', 'nGd': 6, 'F_G_eV': -72669.97471683024, 'F_P_eV': -72670.28837175466, 'dF_meV_Gd': -52.27582073712256, 'half_meV_Gd': -65.2600924165225, 'net_P_muB': 43.99995410637671, 'signs': '++++++', 'max_component_Ry_bohr': np.float64(0.000456782372914892), 'scf_error_Ry': 4.714694816771328e-11, 'IEEE': True}

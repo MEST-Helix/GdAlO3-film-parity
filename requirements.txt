@@ -1,0 +1,6 @@
+# Tested with CPython 3.13.18. Only NumPy and Matplotlib are needed for figures.
+numpy==2.5.5
+matplotlib==3.11.2
+# For the independent enumeration of ideal slabs:
+ase==3.30.0
+spglib==2.8.0

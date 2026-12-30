@@ -1,0 +1,3 @@
+case,Rdiag,tx,ty,tz,spin_sign,protects_all_k,position_err_A,rho_rel,spin_rel
+Al5-top,+++,0.0,0.0,0.0,1,False,0.0,0.0,0.0
+Al5-top,-++,0.4999998007568669,0.5,0.0,-1,False,2.885459282171405e-06,3.827669034180246e-06,4.174867113223878e-06

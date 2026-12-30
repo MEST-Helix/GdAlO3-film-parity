@@ -1,0 +1,4 @@
+&projwfc
+ prefix='film',outdir='./stage6/proj-Al5/tmp7cjve1c1',lsym=.false.,lwrite_overlaps=.false.,
+ filproj='./stage6/proj-Al5/tmp7cjve1c1/proj',filpdos='./stage6/proj-Al5/tmp7cjve1c1/pdos',DeltaE=0.02
+/

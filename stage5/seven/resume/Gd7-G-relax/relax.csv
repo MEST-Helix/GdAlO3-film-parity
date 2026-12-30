@@ -1,0 +1,2 @@
+case,ngd,electrons,nbnd,F_eV,demet_eV,net_muB,target,final,retained,max_force_eV_A,scf_error_Ry,IEEE
+Gd7-G-relax,8,282,183,-89073.6517988641,-0.15167809601910867,-2.099807411772581e-05,+--++--+,+--++--+,True,0.012782650207670823,7.729379976163348e-11,True

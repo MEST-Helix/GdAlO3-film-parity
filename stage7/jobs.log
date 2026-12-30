@@ -1,0 +1,11 @@
+{'case': 'Al7-parallel', 'nGd': 6, 'F_G_eV': -72665.65830424502, 'F_P_eV': -72665.74853686735, 'dF_meV_Gd': -15.038770388249153, 'half_meV_Gd': -21.203621838638934, 'net_P_muB': 43.99990772803924, 'signs': '++++++', 'max_component_Ry_bohr': np.float64(0.08041234457751419), 'scf_error_Ry': 4.941687483503698e-09, 'IEEE': True}
+Gd7-parallel sites 34
+Al7-parallel-relax sites 36
+Gd7-parallel-relax sites 34
+2026-12-23 00:46:52 stage7/Gd7-parallel pw pools 2
+2026-12-23 00:58:01 {'case': 'Gd7-parallel', 'nGd': 8, 'F_G_eV': -89070.51360360942, 'F_P_eV': -89070.94418037374, 'dF_meV_Gd': -53.82209554045403, 'half_meV_Gd': -59.77371648193729, 'net_P_muB': 58.00000000008651, 'signs': '++++++++', 'max_component_Ry_bohr': np.float64(0.06311214570475912), 'scf_error_Ry': 5.415746076183994e-09, 'IEEE': True}
+2026-12-23 00:58:01 stage7/Al7-parallel-relax pw pools 4
+2026-12-23 02:45:09 {'case': 'Al7-parallel-relax', 'nGd': 6, 'F_G_eV': -72669.97471683024, 'F_P_eV': -72670.28837175466, 'dF_meV_Gd': -52.27582073712256, 'half_meV_Gd': -65.2600924165225, 'net_P_muB': 43.99995410637671, 'signs': '++++++', 'max_component_Ry_bohr': np.float64(0.000456782372914892), 'scf_error_Ry': 4.714694816771328e-11, 'IEEE': True}
+2026-12-23 02:45:09 stage7/Gd7-parallel-relax pw pools 2
+2026-12-23 03:58:03 {'case': 'Gd7-parallel-relax', 'nGd': 8, 'F_G_eV': -89073.6517988641, 'F_P_eV': -89074.13425150375, 'dF_meV_Gd': -60.30657995688671, 'half_meV_Gd': -69.43338367439105, 'net_P_muB': 58.00000000005728, 'signs': '++++++++', 'max_component_Ry_bohr': np.float64(0.0004914323310567076), 'scf_error_Ry': 1.022190672078828e-10, 'IEEE': True}
+2026-12-23 03:58:03 queue ended

@@ -1,0 +1,1 @@
+{'case': 'Gd7-parallel', 'nGd': 8, 'F_G_eV': -89070.51360360942, 'F_P_eV': -89070.94418037374, 'dF_meV_Gd': -53.82209554045403, 'half_meV_Gd': -59.77371648193729, 'net_P_muB': 58.00000000008651, 'signs': '++++++++', 'max_component_Ry_bohr': np.float64(0.06311214570475912), 'scf_error_Ry': 5.415746076183994e-09, 'IEEE': True}

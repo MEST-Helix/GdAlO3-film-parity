@@ -1,0 +1,8 @@
+Title: Magnetic-Plane Parity and Altermagnetic Spin Splitting in GdAlO3 Films
+Authors: Xiang Yang Kong, Wei Ren
+Affiliation (Xiang Yang Kong): School of Materials Science and Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China
+Affiliation (Wei Ren): Physics Department, Materials Genome Institute, International Centre for Quantum and Molecular Structures, Shanghai University, Shanghai, 200444, China
+Comments: 5 pages, 4 figures, 1 table
+
+Abstract:
+A GdAlO$_3$(001) film with five chemical planes and two GdO faces shows the strongest altermagnetic spin splitting among the four relaxed films we studied. For collinear $G$-type antiferromagnetic order without spin-orbit coupling, the root-mean-square splitting across eight levels at $(1/4,1/4)$ reaches 20.00 meV in this film (0.73 nm between outer Gd planes). A seven-plane film with AlO$_2$ faces (1.13 nm between outer Al planes) retains the same $d_{xy}$ sign reversal but yields only 0.790 meV. Both films contain three Gd planes. In the other two films, an even number of Gd planes enforces spin degeneracy through combined inversion and time reversal. Parallel alignment is lower in energy by 52--81 meV per Gd in all four films, making stabilization of $G$-type order essential for observing the predicted splitting.

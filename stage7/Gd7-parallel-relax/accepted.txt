@@ -1,0 +1,1 @@
+{'case': 'Gd7-parallel-relax', 'nGd': 8, 'F_G_eV': -89073.6517988641, 'F_P_eV': -89074.13425150375, 'dF_meV_Gd': -60.30657995688671, 'half_meV_Gd': -69.43338367439105, 'net_P_muB': 58.00000000005728, 'signs': '++++++++', 'max_component_Ry_bohr': np.float64(0.0004914323310567076), 'scf_error_Ry': 1.022190672078828e-10, 'IEEE': True}

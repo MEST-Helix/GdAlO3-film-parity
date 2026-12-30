@@ -1,0 +1,7 @@
+# Preserve byte-level checksums across operating systems.
+* -text
+*.pdf binary
+*.png binary
+*.xml diff
+*.csv diff
+*.out diff

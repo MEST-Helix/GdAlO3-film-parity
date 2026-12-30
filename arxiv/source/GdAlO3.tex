@@ -1,0 +1,167 @@
+\documentclass[aps,prl,reprint,superscriptaddress,amsmath,amssymb,nofootinbib,floatfix]{revtex4-2}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Magnetic-Plane Parity and Altermagnetic Spin Splitting in GdAlO3 Films},pdfauthor={Xiang Yang Kong, Wei Ren}}
+\begin{document}
+\title{Magnetic-Plane Parity and Altermagnetic Spin Splitting in \texorpdfstring{GdAlO$_3$}{GdAlO3} Films}
+\author{Xiang Yang Kong}
+\email{xykong@sjtu.edu.cn}
+\affiliation{School of Materials Science and Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China}
+\author{Wei Ren}
+\email{renwei@shu.edu.cn}
+\affiliation{Physics Department, Materials Genome Institute, International Centre for Quantum and Molecular Structures, Shanghai University, Shanghai, 200444, China}
+\date{23 December 2026}
+\begin{abstract}
+A GdAlO$_3$(001) film with five chemical planes and two GdO faces shows the strongest altermagnetic spin splitting among the four relaxed films we studied. For collinear $G$-type antiferromagnetic order without spin-orbit coupling, the root-mean-square splitting across eight levels at $(1/4,1/4)$ reaches 20.00 meV in this film (0.73 nm between outer Gd planes). A seven-plane film with AlO$_2$ faces (1.13 nm between outer Al planes) retains the same $d_{xy}$ sign reversal but yields only 0.790 meV. Both films contain three Gd planes. In the other two films, an even number of Gd planes enforces spin degeneracy through combined inversion and time reversal. Parallel alignment is lower in energy by 52--81 meV per Gd in all four films, making stabilization of $G$-type order essential for observing the predicted splitting.
+\end{abstract}
+\maketitle
+
+\noindent
+A surface can distinguish the two spin sublattices of a compensated magnet even when the bulk bands are spin degenerate. In a film with two equivalent faces, the surface spin contrasts can cancel at every energy and momentum. Which films retain a measurable splitting when the ions relax?
+
+Spin-group theory identifies the spatial operations that exchange spin sublattices in a collinear magnet \cite{smejkal,zeng}. Surface spin groups establish which cuts of a bulk antiferromagnet allow nonrelativistic altermagnetic splitting \cite{lange}. Hidden and visible responses, including odd--even effects, have also been predicted for stacks of van der Waals antiferromagnets \cite{huang}. A cut through an oxide presents a distinct counting problem. A chemical plane need not contain a magnetic ion, and reversing the order of the planes may either preserve or exchange the spin sublattices. A classification of one face alone does not specify this operation.
+
+We study symmetric (001) films of orthorhombic $\mathrm{GdAlO_3}$ in the $Pbnm$ setting of the neutron-derived magnetic structure \cite{neutron,magndata}. For collinear $G$-type order, the parity of the number of Gd planes determines whether the two surface spin contrasts add or cancel. By comparing films with the same number of Gd planes but different terminations, we separate this symmetry condition from the effect of ionic relaxation on the splitting.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{stack.pdf}
+\caption{\label{fig:stack}Spin contrast in symmetric $G$-type films. (a),(b) Five chemical planes. Signs label individual Gd spins, not plane moments. $D_t$ and $D_b$ denote the two surface spin contrasts. (c) At each thickness $L$, the number $N$ of Gd planes is even (blue) for one termination and odd (orange) for the other. All eight $S_8$ values [Eq.~(\ref{eq:rms})] are from self-consistent (SCF) spectra at $\mathbf q_0=(1/4,1/4)$ on the same shifted mesh. Fixed denotes bulk-truncated coordinates.}
+\end{figure}
+
+\textit{Plane reversal.}---Let $L$ count alternating GdO and $\mathrm{AlO_2}$ planes, grouping the rumpled oxygen sites with their parent plane. Identical terminations require odd $L$. There are two Gd sites of opposite spin in each of the $N$ magnetic planes. For $L\geq 3$,
+\begin{equation}
+ N=\frac{L+\xi}{2},\qquad
+ \xi=\begin{cases}+1&\mathrm{GdO\ faces},\\-1&\mathrm{AlO_2\ faces}.\end{cases}
+ \label{eq:count}
+\end{equation}
+The in-plane glide $g=\{m_x|\tfrac12\,\tfrac12\,0\}$ exchanges these sites within every GdO plane. We use spin labels independent of the spatial axes. An operation that exchanges them is understood to be accompanied by a spin flip.
+
+There are only two ways to map the ordered planes of a finite slab onto themselves: preserve their sequence or reverse it. In the first case the chemical motif allows only the identity and $g$, modulo in-plane translations. To see why, consider one GdO plane. In fractional coordinates each species forms a pair $(x,y)$ and $(1/2-x,y+1/2)$. The Gd and O representatives are $(0.483,0.46575)$ and $(0.5775,0.9875)$, respectively. Neither pair admits a shorter translation. Reversing $y$ would require different translations for Gd and O, with or without reversal of $x$. The orthorhombic metric rules out interchanging the axes.
+
+For odd $N$, the central plane is GdO. Reflection $m_z$ through this plane reverses the stack and preserves the spin labels. For even $N$, the center lies in an $\mathrm{AlO_2}$ plane. Inversion $\mathcal P$ through an Al site reverses the stack and exchanges opposite spins [Fig.~\ref{fig:stack}]. Composing either reversal with $g$ exhausts the remaining operations, since the product of any two reversals preserves the sequence. The decorated motif repeats after four chemical planes. Increasing $L$ by four leaves the mapping $j\mapsto L-1-j$ unchanged modulo four, including the oxygen displacements. This extends the result to arbitrary symmetric truncations of that motif. A separate site enumeration using \textsc{spglib} \cite{spglib} reproduced the operation sets for both terminations at every odd $L$ from 3 through 31. These are structural checks, not total-energy calculations.
+
+Write $A_{\ell s}(\mathbf q,E)$ for a spectral trace projected on plane $\ell$ and spin $s$, with in-plane momentum in reciprocal lattice units. Let $D_\ell=A_{\ell\uparrow}-A_{\ell\downarrow}$. Complex conjugation in each scalar spin block relates $\mathbf q$ to $-\mathbf q$. In the even case inversion followed by time reversal, $\mathcal{PT}$, therefore relates opposite spins on opposite faces at the \emph{same} momentum. In the odd case $m_z$ relates equal spins. Both statements reduce to
+\begin{equation}
+ \boxed{D_t(\mathbf q,E)=pD_b(\mathbf q,E),\quad p=(-1)^{N-1}.}
+ \label{eq:parity}
+\end{equation}
+Equation~(\ref{eq:parity}) applies to any two symmetry-related planes provided the self-consistent magnetic state retains the corresponding operation. For $p=-1$ the whole-film spectrum is spin degenerate, yet $D_t$ need not vanish because $\mathcal{PT}$ interchanges the faces. For $p=+1$ the two faces add, but symmetry does not require a nonzero splitting.
+
+For each energy rank $n$, define $\Delta_n=\epsilon_{n\uparrow}-\epsilon_{n\downarrow}$. The glide flips the spin and reflects $q_x$. Combining it with complex conjugation gives
+\begin{equation}
+ \Delta_n(-q_x,q_y)=\Delta_n(q_x,-q_y)=-\Delta_n(q_x,q_y).
+ \label{eq:glide}
+\end{equation}
+Both axes and their zone-edge counterparts are nodes. An analytic splitting near $\Gamma$ can start with $q_xq_y$, of $d_{xy}$ form. At crossings this statement about spectral symmetry does not assign an orbital character to a rank.
+
+\textit{Two coupled faces.}---A minimal Hamiltonian illustrates why energy degeneracy and local spin contrast are compatible. Let $\tau_z=\pm1$ label the two faces, $s=\pm1$ the spin, $t$ a real hybridization, and $h=D\sin(2\pi q_x)\sin(2\pi q_y)$ an allowed exchange field. Relative to a common dispersion, take
+\begin{equation}
+ H_s=t\tau_x+\frac{sh}{2}[(1+p)\mathbb{I}+(1-p)\tau_z].
+ \label{eq:model}
+\end{equation}
+For odd $N$ the energies are $sh+\eta|t|$, with $\eta=\pm1$. For even $N$ both spins have energies $\eta\sqrt{t^2+h^2}$, yet their weights on the top face differ by $\eta h/\sqrt{t^2+h^2}$, opposite to the bottom face. A potential imbalance $V\tau_z$ changes the even-$N$ energies to $\eta\sqrt{t^2+(V+sh)^2}$. The model thus predicts a reversal of the splitting on exchanging the biased face.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{levels.pdf}
+\caption{\label{fig:levels}Mirror test at fixed potential for the relaxed $G$-type films. At each rank $n$, the upper bar gives $\Delta_n$ at $\mathbf q_0$ and the lower bar at $m_x\mathbf q_0$. In (a) and (d), $\mathcal{PT}$ protects degeneracy. Gray bars show numerical residuals on a common $\pm8\,\mu$eV scale. In (b) and (c), blue and orange bars show the sign reversal for odd $N$, on separate meV scales.}
+\end{figure}
+
+\textit{Electronic structure.}---We modeled neutral slabs in Quantum ESPRESSO 7.6 \cite{qe,qe2,qe3} with scalar-relativistic projector augmented waves \cite{paw}, PBE \cite{pbe}, and $U_{\mathrm{eff}}=6$ eV on Gd $4f$ orbitals \cite{u}. The in-plane periods were 5.251 and 5.301 \AA, with an initial vacuum gap of 18 \AA. We used 50 and 400 Ry cutoffs for wave functions and density, a shifted $2\times2\times1$ mesh, and 0.01 Ry Gaussian smearing unless noted. For each termination at $L=5$ and 7, we relaxed the ions at fixed cell first for $G$-type order and then independently for parallel alignment starting from the relaxed $G$ structure. All eight optimizations met the force-component and energy thresholds of $5\times10^{-4}$ Ry/bohr and $10^{-5}$ Ry. We measure thickness $d$ between the mean heights of the two outermost cation planes in the relaxed $G$ structure.
+
+We quantify the splitting across eight levels by
+\begin{equation}
+ S_8(\mathbf q)=\left[\frac{1}{8}\sum_{n=r-7}^{r}
+ \Delta_n(\mathbf q)^2\right]^{1/2},\quad r=N_e/2 ,
+ \label{eq:rms}
+\end{equation}
+where $N_e$ is the valence electron count per cell. This choice of $r$ does not assume a gap. The root mean square avoids cancellation between levels with opposite signs; we use $\Delta_n$ to test sign reversals.
+
+Adding two chemical planes increases $N$ by one. The termination that permits splitting therefore switches from GdO at $L=5$ to $\mathrm{AlO_2}$ at $L=7$ [Fig.~\ref{fig:stack}(c)]. Both films have three Gd planes, but only one retains a large splitting after relaxation.
+
+\textit{Relaxation reverses the amplitude hierarchy.}---At bulk-truncated coordinates, $S_8(\mathbf q_0)$ is larger for seven-plane $\mathrm{AlO_2}$ (77.84 meV) than for five-plane GdO (29.14 meV). Relaxation reduces the former by $99.0\%$ to 0.790 meV and the latter by $31.4\%$ to 20.00 meV. The five-plane GdO film thus exhibits a 25-fold larger splitting at $\mathbf q_0$ after relaxation. For even $N$, the relaxed SCF residuals are 0.00155 meV for five-plane $\mathrm{AlO_2}$ and 0.00096 meV for seven-plane GdO.
+
+All four relaxed films retain the $G$-type spin signs and have net moments below $2.2\times10^{-5}\,\mu_B$ per cell. We tested the spin density under each operation, including the translation phase of the glide. The relative residual for the spin-reversing glide is below $6\times10^{-6}$ throughout. For even $N$, spin-reversing inversion gives residuals of $4.7\times10^{-6}$ and $3.0\times10^{-6}$ at $L=5$ and 7, respectively. For odd $N$, the residual for spin-preserving $m_z$ is below $3\times10^{-7}$ at both thicknesses.
+
+\textit{Mirror reversal and nodes.}---The shifted SCF mesh includes $\mathbf q_0$ but misses $\Gamma$ and the axes. For each relaxed film we rediagonalized the Hamiltonian at fixed potential at $(\pm1/4,\pm1/4)$, $\Gamma$, $(1/4,0)$, and $(0,1/4)$.
+
+For five-plane GdO, $\Delta_{102}$ changes from $+20.322$ to $-20.319$ meV under $m_x$ [Fig.~\ref{fig:levels}(b)]. For seven-plane $\mathrm{AlO_2}$, the corresponding $\Delta_{132}$ changes from $+0.347$ to $-0.351$ meV [Fig.~\ref{fig:levels}(c)]. Rank 127 alone contributes about $75\%$ of $S_8^2$ at $\mathbf q_0$ in this fixed-potential test. A second quartet at $(\pm3/16,\pm5/16)$ confirms the sign pattern: at positive $q_y$, $\Delta_{132}$ changes from $+0.367$ to $-0.370$ meV on reversing $q_x$. Across both quartets and all eight ranks, the largest absolute sum of mirror-related differences is 0.0036 meV or less. The largest axial $S_8$ including $\Gamma$ is 0.00091 meV. The weak signal thus retains the $d_{xy}$ sign pattern of Eq.~(\ref{eq:glide}).
+
+For seven-plane GdO [Fig.~\ref{fig:levels}(d)], $\Delta_{141}$ remains $+6.64\,\mu$eV at both mirror points when the diagonalization threshold is tightened from $10^{-8}$ to $10^{-10}$ Ry at fixed density. With $S_8(\mathbf q_0)=2.37\,\mu$eV comparable to the axial residuals, we resolve no physical splitting.
+
+Before relaxation, ranks 132 and 133 of seven-plane $\mathrm{AlO_2}$ at $\mathbf q_0$ lie more than 0.39 eV from other levels. Their spin centroid difference reverses from $+56.53$ to $-56.58$ meV under $m_x$. A $\Gamma$-centered $4\times4\times1$ SCF mesh gives $S_8=75.32$ meV for this geometry. The relaxed sub-meV value still requires a denser mesh check. The seven-plane optimizations met the convergence criteria but reported floating-point flags on exit.
+
+We also reversed both Gd spins in the three-plane $\mathrm{AlO_2}$ film ($N=1$) at fixed coordinates. At $\mathbf q_0$, $\Delta_{53}$ changes from $-148.61$ to $+148.60$ meV. Reflecting the momentum in the original domain gives $+148.58$ meV. Both domains have net moments below $5\times10^{-5}\,\mu_B$ per cell. The mirror operation within one domain thus reproduces the sign change induced by reversing the magnetic order.
+
+\begin{table*}[t]
+\caption{\label{tab:energy}Thickness, spin splitting, and magnetic energies of symmetric films. $L$ counts chemical planes and $N_{\rm Gd}$ counts Gd atoms per cell. The outer cation spacing $d$ and $S_8(\mathbf q_0)$ refer to the relaxed $G$ state. $R_G=(F_G^{\rm fixed}-F_G^{\rm relaxed})/N_{\rm Gd}$ is the relaxation energy gain. $\Delta F=(F_{\parallel}-F_G)/N_{\rm Gd}$ compares the two orders at bulk-truncated coordinates or after separate relaxations. Energies $R_G$ and $\Delta F$ are in meV per Gd. $M_{\parallel}$ is the relaxed parallel moment in $\mu_B$ per cell.}
+\begin{ruledtabular}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rlrrrrrrr}
+$L$ & Faces & $N_{\rm Gd}$ & $d$ (nm) & $S_8$ (meV) & $R_G$ & $\Delta F_{\rm fixed}$ & $\Delta F_{\rm relaxed}$ & $M_{\parallel}$\\
+\hline
+5 & $\mathrm{AlO_2}$ & 4 & 0.743 & 0.00155 & 812.02 & $-23.15$ & $-81.08$ & 30\\
+5 & GdO & 6 & 0.732 & 20.00 & 366.12 & $-72.03$ & $-80.10$ & 44\\
+7 & $\mathrm{AlO_2}$ & 6 & 1.126 & 0.790 & 719.40 & $-15.04$ & $-52.28$ & 44\\
+7 & GdO & 8 & 1.102 & 0.00096 & 392.27 & $-53.82$ & $-60.31$ & 58\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{surfaces.pdf}
+\caption{\label{fig:layer}Outer-plane spin spectra of the relaxed five-plane $G$-type films at $\mathbf q_0$. Top and bottom contrasts (a) cancel for $\mathrm{AlO_2}$ faces and (b) coincide for GdO faces. Vertical scales differ. The Gaussian width is 50 meV and each film has its own Fermi-level reference.}
+\end{figure}
+
+\textit{The local signal in a degenerate film.}---Figure~\ref{fig:layer} tests Eq.~(\ref{eq:parity}) using the wave functions rather than the eigenvalue differences. We sum squared projections onto L\"owdin-orthogonalized atomic orbitals of each plane, without averaging the projections over symmetry operations. Summing all computed states with a common spectral kernel makes the result insensitive to rotations of an exactly degenerate orbital basis within each spin block. We define a two-face contrast
+\begin{equation}
+ C_\pm=\frac{\int_W |D_t\pm D_b|\,dE}
+ {\int_W\sum_{s}(A_{ts}+A_{bs})\,dE},
+ \quad W=E_F\pm0.5\ {\rm eV},
+ \label{eq:contrast}
+\end{equation}
+and use the analogous one-face ratio $C_t$ with only the top plane in both integrands.
+
+At $\mathbf q_0$, the $\mathrm{AlO_2}$ film has $C_t=2.182\%$, yet $C_+=0.00079\%$ and $C_-=2.182\%$. Replacing each pair of equal-rank spin energies by their mean at fixed projection weights leaves $C_t$ unchanged to the precision shown. The local contrast therefore survives removal of the numerical residuals in Fig.~\ref{fig:levels}(a). For GdO, $C_+=18.075\%$ and $C_-<10^{-6}\%$. Gaussian widths of 20, 50, and 100 meV all suppress $C_+$ for $\mathrm{AlO_2}$ and $C_-$ for GdO. The contrast magnitudes depend on resolution and the choice of projectors.
+
+{\interlinepenalty=10000
+\textit{Breaking face equivalence.}---In the relaxed five-plane $\mathrm{AlO_2}$ film, we moved the four oxygen atoms on one face inward by 0.05 \AA\ and held all other atoms fixed. This removes inversion but preserves the glide at fixed composition and plane count.\par}
+
+The displacement raises $S_8(\mathbf q_0)$ from 0.00155 to 7.34 meV on the SCF mesh. The fixed-potential test gives the same 7.34 meV, with $\Delta_{93}$ reversing from $-1.597$ to $+1.597$ meV under $m_x$ [Fig.~\ref{fig:oxygen}]. The net moment is $8.3\times10^{-7}\,\mu_B$ per cell and the spin-density glide residual is $4.2\times10^{-6}$. Tightening the SCF threshold from $10^{-8}$ to $10^{-11}$ Ry reduces the largest axial difference from 0.223 to 0.0013 meV and the mirror mismatch from 0.156 to 0.0026 meV across ranks 86--93. We report the tighter result. Periodic-image fields may affect its magnitude in the absence of a dipole correction.
+
+\begin{figure}[!htbp]
+\includegraphics[width=\columnwidth]{oxygen.pdf}
+\caption{\label{fig:oxygen}Fixed-potential test after displacing oxygen on one face of the five-plane $\mathrm{AlO_2}$ film. (a) $\Delta_{93}$ at the seven calculated momenta, in reciprocal lattice units. Filled symbols give the signed differences in meV; open circles mark values below 0.0013 meV in magnitude. No interpolation is used. (b) The two spin spectra interchange under reflection, as seen from the opposite differences at each rank.}
+\end{figure}
+
+Moving the four oxygen atoms on \emph{each} face inward by the same amount preserves ionic inversion. The electronic solution, however, carries $1.994\,\mu_B$ per cell and has a spin-density residual of 0.129 under inversion with spin reversal. It therefore fails the compensation test.
+
+\textit{Role of magnetic stacking.}---In unrelaxed five-plane $\mathrm{AlO_2}$, switching from $G$- to $C$-type order makes inversion preserve the spin labels. At fixed coordinates, $S_8(\mathbf q_0)$ rises from 0.0024 to 63.46 meV. The parity rule is specific to the magnetic stacking.
+
+\textit{Magnetic competition.}---Parallel alignment is lower in energy in all four films before and after relaxation (Table~\ref{tab:energy}). From five to seven planes, its advantage after relaxation falls from 81.08 to 52.28 meV per Gd for $\mathrm{AlO_2}$ and from 80.10 to 60.31 meV per Gd for GdO. The largest splitting and the lowest cost of $G$-type order occur in different films.
+
+Subtracting half the smearing contribution from the energy functional $F$ leaves the ordering unchanged. For $\mathrm{AlO_2}$ and GdO faces, respectively, the corrected relaxed $\Delta F$ values are $-100.30$ and $-92.24$ meV per Gd at $L=5$, and $-65.26$ and $-69.43$ meV per Gd at $L=7$.
+
+The alternating planes carry opposite formal charges \cite{tasker}. Each $\Delta F$ compares magnetic orders at fixed stoichiometry and termination.
+
+\textit{Experimental test.}---For a single domain, opposite faces give opposite spin contrasts for even $N$ and equal contrasts for odd $N$. A probe with spin-independent weights $w_t$ and $w_b$ detects $(w_t+p w_b)D_t$, which can be finite even in a spin-degenerate film. The decisive test is a reversal of the signed energy difference under momentum reflection.
+
+\textit{Conclusion.}---The five-plane GdO-terminated film ($d=0.73$ nm) shows the strongest altermagnetic splitting for $G$-type order. Its $S_8(\mathbf q_0)$ reaches 20.00 meV, compared with 0.790 meV for seven-plane $\mathrm{AlO_2}$ ($d=1.13$ nm), despite both films having three Gd planes. Five-plane $\mathrm{AlO_2}$ and seven-plane GdO remain spin degenerate. The experimental challenge is to stabilize $G$-type order in the five-plane GdO film, where parallel alignment is lower in energy by 80.10 meV per Gd.
+
+\interlinepenalty=10000
+\begin{thebibliography}{99}
+\bibitem{smejkal} L. \v{S}mejkal, J. Sinova, and T. Jungwirth, \href{https://doi.org/10.1103/PhysRevX.12.031042}{Phys. Rev. X \textbf{12}, 031042 (2022)}.
+\bibitem{zeng} S. Zeng and Y.-J. Zhao, \href{https://doi.org/10.1103/PhysRevB.110.054406}{Phys. Rev. B \textbf{110}, 054406 (2024)}.
+\bibitem{lange} C. Lange, R. Jaeschke-Ubiergo, A. Chakraborty, X. H. Verbeek, L. \v{S}mejkal, J. Sinova, and A. Mook, \href{https://doi.org/10.1103/6j6l-kb6x}{Phys. Rev. X \textbf{16}, 031066 (2026)}.
+\bibitem{huang} Y. Huang, Y. Zheng, S. A. Yang, and Y. Lu, \href{https://doi.org/10.1103/lnn6-hg4z}{Phys. Rev. B \textbf{114}, L140410 (2026)}.
+\bibitem{neutron} S. Qu\'ezel, J. Rossat-Mignod, and F. Tch\'eou, \href{https://doi.org/10.1016/0038-1098(82)90361-1}{Solid State Commun. \textbf{42}, 103 (1982)}.
+\bibitem{magndata} Bilbao Crystallographic Server, \href{https://www.cryst.ehu.eus/magndata/index.php?this_label=0.410}{MAGNDATA entry 0.410, $\mathrm{GdAlO_3}$}.
+\bibitem{spglib} A. Togo, K. Shinohara, and I. Tanaka, \href{https://doi.org/10.1080/27660400.2024.2384822}{Sci. Technol. Adv. Mater. Methods \textbf{4}, 2384822 (2024)}.
+\bibitem{qe} P. Giannozzi \textit{et al.}, \href{https://doi.org/10.1088/0953-8984/21/39/395502}{J. Phys.: Condens. Matter \textbf{21}, 395502 (2009)}.
+\bibitem{qe2} P. Giannozzi \textit{et al.}, \href{https://doi.org/10.1088/1361-648X/aa8f79}{J. Phys.: Condens. Matter \textbf{29}, 465901 (2017)}.
+\bibitem{qe3} P. Giannozzi \textit{et al.}, \href{https://doi.org/10.1063/5.0005082}{J. Chem. Phys. \textbf{152}, 154105 (2020)}.
+\bibitem{paw} P. E. Bl\"ochl, \href{https://doi.org/10.1103/PhysRevB.50.17953}{Phys. Rev. B \textbf{50}, 17953 (1994)}.
+\bibitem{pbe} J. P. Perdew, K. Burke, and M. Ernzerhof, \href{https://doi.org/10.1103/PhysRevLett.77.3865}{Phys. Rev. Lett. \textbf{77}, 3865 (1996)}.
+\bibitem{u} S. L. Dudarev, G. A. Botton, S. Y. Savrasov, C. J. Humphreys, and A. P. Sutton, \href{https://doi.org/10.1103/PhysRevB.57.1505}{Phys. Rev. B \textbf{57}, 1505 (1998)}.
+\bibitem{tasker} P. W. Tasker, \href{https://doi.org/10.1088/0022-3719/12/22/036}{J. Phys. C \textbf{12}, 4977 (1979)}.
+\end{thebibliography}
+\end{document}
