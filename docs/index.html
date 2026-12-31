@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switching Altermagnetic Spin Splitting by Atomic-Layer Parity in Oxide Thin Films</title>
+<meta name="description" content="Explore how the number of Gd planes controls nonrelativistic spin splitting in GdAlO₃ films. Read the manuscript and download the Quantum ESPRESSO calculations.">
+<meta property="og:title" content="Switching Altermagnetic Spin Splitting by Atomic-Layer Parity in Oxide Thin Films">
+<meta property="og:image" content="https://mest-helix.github.io/GdAlO3-film-parity/figures/Fig1.png">
+<link rel="stylesheet" href="style.css"><script defer src="study.js"></script></head>
+<body id="top">
+<header><div class="wrap bar"><a class="brand" href="index.html" aria-label="MEST-Helix research home"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><g fill="none" stroke-width="3.4" stroke-linecap="round"><path stroke="#125b94" d="M5 11h25m-6-6 6 6-6 6"/><path stroke="#bd421c" d="M31 25H6m6-6-6 6 6 6"/></g></svg>MEST–Helix</a>
+<nav aria-label="Research"><a href="#abstract">Abstract</a><a href="#mechanism">Mechanism</a><a href="#results">Results</a><a href="#data">Data</a></nav>
+<a class="outline" href="https://github.com/MEST-Helix/GdAlO3-film-parity">GitHub</a></div></header>
+<main>
+<div class="wrap hero">
+<div class="intro">
+<div class="kicker">Computational magnetism <i></i> <span>GdAlO₃ (001)</span></div>
+<h1>Switching Altermagnetic Spin Splitting by <em>Atomic-Layer Parity</em> in Oxide Thin Films</h1>
+<p class="lede">Adding two chemical planes switches which surface termination allows spin splitting, even when the net magnetic moment vanishes.</p>
+<div class="authors">
+<div><a href="mailto:xykong@sjtu.edu.cn">Xiang Yang Kong</a><small>Shanghai Jiao Tong University</small></div>
+<div><a href="mailto:renwei@shu.edu.cn">Wei Ren</a><small>Shanghai University</small></div>
+</div>
+<div class="actions"><a class="button" download="GdAlO3.pdf" href="GdAlO3.pdf">Download PDF</a><a class="outline" href="paper.html">Read online</a></div>
+</div>
+<figure class="cover"><a href="figures/Fig1.png" aria-label="Enlarge graphical abstract, Figure 1"><img src="figures/Fig1.png" width="1360" height="1980" alt="Figure 1. Crystal, two compensated layers of Gd spins, five-plane stacks and self-consistent splittings before and after relaxation."></a>
+<figcaption>Graphical abstract · Figure 1 <a href="figures/Fig1.png">Full size</a></figcaption></figure>
+</div>
+<section id="abstract" class="tint"><div class="wrap split">
+<div><div class="kicker">The manuscript</div><h2>Abstract</h2>
+<a class="textlink" href="paper.html">Read all five pages</a></div>
+<p class="abstract">A GdAlO₃(001) film with five chemical planes and two GdO faces shows the strongest altermagnetic spin splitting among the four relaxed films we studied. For collinear <i>G</i>-type antiferromagnetic order without spin-orbit coupling, the root-mean-square splitting across eight levels at (1/4,1/4) reaches <strong>20.00 meV</strong> in this film (0.73 nm between outer Gd planes). A seven-plane film with AlO₂ faces (1.13 nm between outer Al planes) retains the same <i>d</i><sub>xy</sub> sign reversal but yields only <strong>0.790 meV</strong>. Both films contain three Gd planes. In the other two films, an even number of Gd planes enforces spin degeneracy through combined inversion and time reversal. Parallel alignment is lower in energy by 52–81 meV per Gd in all four films, making stabilization of <i>G</i>-type order essential for observing the predicted splitting.</p>
+</div></section>
+<section id="mechanism" class="wrap">
+<div class="kicker">Crystal structure &amp; mechanism</div>
+<h2>Count the magnetic planes</h2>
+<div class="columns"><p>Orthorhombic GdAlO₃ has a <i>Pbnm</i> perovskite structure with tilted, corner-sharing AlO₆ octahedra. Along [001], GdO and AlO₂ planes alternate. In the bulk <i>G</i>-type model, each Gd moment opposes its four in-plane and two out-of-plane Gd neighbors. Each GdO plane has zero net moment.</p>
+<p>The spin pattern reverses across each AlO₂ plane. For equivalent faces, the surface spin contrasts obey <span class="eq">D<sub>top</sub> = (−1)<sup>N−1</sup> D<sub>bottom</sub></span>, where <i>N</i> counts Gd planes. Even <i>N</i> gives cancellation. Odd <i>N</i> allows the contrasts to add. A glide exchanges spin labels and reverses the signed splitting under momentum reflection.</p></div>
+<div class="explorer" hidden>
+<div><h3>Build a symmetric film</h3>
+<fieldset><legend>Chemical planes</legend><button data-l="5" aria-pressed="true">5 planes</button><button data-l="7" aria-pressed="false">7 planes</button></fieldset>
+<fieldset><legend>Both surfaces</legend><button data-face="Gd" aria-pressed="true">GdO</button><button data-face="Al" aria-pressed="false">AlO₂</button></fieldset>
+</div>
+<figure><div id="stack" aria-hidden="true"></div><figcaption>Layer schematic · opposite Gd moments</figcaption></figure>
+<div aria-live="polite" id="prediction"></div></div>
+<p class="detail">The illustration shows relative spin directions, not a plane magnetization. The four films below use neutral, symmetric slabs without spin–orbit coupling.</p>
+</section>
+<section class="wrap ruled" id="results">
+<div class="kicker">Computational results</div><h2>Relaxation changes the ranking</h2>
+<p class="description">Both films with three Gd planes allow splitting. Before relaxation the seven-plane AlO₂ film has the larger signal. After relaxation the five-plane GdO film has the larger signal, by a factor of about 25.</p>
+<div class="tablewrap"><table><caption>Self-consistent S₈ at q₀ = (¼, ¼), in meV</caption>
+<thead><tr><th>Planes</th><th>Faces</th><th>Gd planes</th><th>Fixed</th><th>Relaxed</th><th>Symmetry</th></tr></thead>
+<tbody>
+<tr data-model="Al5"><td>5</td><td>AlO₂</td><td>2</td><td>0.00240</td><td>0.00155</td><td>PT protected</td></tr>
+<tr data-model="Gd5"><td>5</td><td>GdO</td><td>3</td><td>29.14</td><td>20.00</td><td>Splitting allowed</td></tr>
+<tr data-model="Al7"><td>7</td><td>AlO₂</td><td>3</td><td>77.84</td><td>0.790</td><td>Splitting allowed</td></tr>
+<tr data-model="Gd7"><td>7</td><td>GdO</td><td>4</td><td>0.02294</td><td>0.00096</td><td>PT protected</td></tr>
+</tbody></table></div>
+<p class="detail">S₈ is the root mean square of eight equal-rank spin energy differences. Nonzero values in protected films are numerical residuals. The relaxed seven-plane AlO₂ signal still needs a denser mesh check.</p>
+<div class="plots">
+<article><div><div class="kicker">Mirror reversal</div><h3>Spin labels reverse under reflection</h3><p>For the relaxed five-plane GdO film, the signed difference at rank 102 changes from +20.322 to −20.319 meV when qₓ changes sign. The seven-plane AlO₂ film shows a smaller reversal. Gray panels show numerical residuals in μeV, not resolved splittings. These are fixed-potential tests.</p><a class="textlink" href="data/mirror.csv" download>Download mirror reversal data (CSV)</a></div>
+<figure><a href="figures/Fig2.png"><img src="figures/Fig2.png" loading="lazy" alt="Mirror-related spin differences in four films at fixed potential."></a></figure></article>
+<article><div><div class="kicker">Surface spectra</div><h3>Opposite faces can cancel</h3><p>The five-plane AlO₂ film has opposite spin contrasts on the top and bottom surfaces. The whole film is spin degenerate even though each surface has spin contrast. In the GdO film the two spectra coincide. Each panel uses its own vertical scale and Fermi energy.</p><a class="textlink" href="data/layers.csv" download>Download surface spectra data (CSV)</a></div>
+<figure><a href="figures/Fig3.png"><img src="figures/Fig3.png" loading="lazy" alt="Outer-layer projected spin spectra at q₀ with 50 meV Gaussian broadening."></a></figure></article>
+<article><div><div class="kicker">Oxygen displacement</div><h3>Breaking face equivalence</h3><p>Moving four oxygen atoms on just one AlO₂ face inward by 0.05 Å removes inversion symmetry. In the five-plane film, self-consistent S₈ rises from 0.00155 to 7.34 meV. The plotted fixed-potential test shows the sign reversal of Δ₉₃. This asymmetric control lies outside the equivalent-face rule.</p><a class="textlink" href="data/oxygen.csv" download>Download oxygen displacement data (CSV)</a></div>
+<figure><a href="figures/Fig4.png"><img src="figures/Fig4.png" loading="lazy" alt="Seven calculated momenta and mirrored energy differences for the asymmetric film."></a></figure></article>
+</div></section>
+<section class="tint" id="data"><div class="wrap split">
+<div><div class="kicker">Research archive</div><h2>Paper &amp; data</h2><p>Quantum ESPRESSO 7.6 · PBE + U<br>Gd 4f: U<sub>eff</sub> = 6 eV<br>Shifted 2 × 2 × 1 mesh<br>Cutoffs: 50 / 400 Ry</p></div>
+<div class="resources"><h3>Magnetic-Plane Parity and Altermagnetic Spin Splitting in GdAlO₃ Films</h3>
+<p>Xiang Yang Kong &amp; Wei Ren · Manuscript, 31 December 2026</p>
+<div class="actions"><a class="button" download="GdAlO3.pdf" href="GdAlO3.pdf">Download PDF</a><a class="outline" href="paper.html">Read online</a></div>
+<a class="resource" href="data/bulk-G.in" download>Bulk G-type crystal structure<span>QE input</span></a>
+<a class="resource" href="data/cases.csv" download>Index of 23 calculations<span>CSV</span></a>
+<a class="resource" href="data/stack.csv" download>Spin splitting by thickness<span>CSV</span></a>
+<a class="resource" href="data/energies.csv" download>Magnetic energies<span>CSV</span></a>
+<a class="resource" href="https://github.com/MEST-Helix/GdAlO3-film-parity/tree/main/inputs">Self-consistent input files<span>GitHub</span></a>
+<a class="resource" href="https://github.com/MEST-Helix/GdAlO3-film-parity/blob/main/REPRODUCING.md">Reproduction guide<span>GitHub</span></a>
+<a class="resource" href="https://github.com/MEST-Helix/GdAlO3-film-parity/archive/refs/heads/main.zip">Complete repository<span>ZIP</span></a>
+</div></div></section>
+</main><footer class="wrap">MEST–Helix · GdAlO₃ thin films <a href="#top">Back to top</a></footer></body></html>

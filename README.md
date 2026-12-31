@@ -4,7 +4,9 @@
 
 **Wei Ren** · Physics Department, Materials Genome Institute, International Centre for Quantum and Molecular Structures, Shanghai University, Shanghai, 200444, China
 
-[Read the paper](GdAlO3.pdf) · [中文说明](README.zh-CN.md) · [Reproduction guide](REPRODUCING.md) · [23 calculations](cases.csv) · [Citation](CITATION.cff)
+**[Research website](https://mest-helix.github.io/GdAlO3-film-parity/)** · [Read online](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [Download PDF](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [Read on GitHub without a PDF viewer](PAPER.md)
+
+[中文说明](README.zh-CN.md) · [Reproduction guide](REPRODUCING.md) · [23 calculations](cases.csv) · [Citation](CITATION.cff)
 
 This repository accompanies the manuscript revised on 31 December 2026. [Figure 1](arxiv/analysis/Fig1.png) shows the orthorhombic GdAlO₃ structure and G-type order alongside the thickness and termination comparison for symmetric, neutral (001) films. It is a research snapshot, not a claim of publication.
 

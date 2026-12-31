@@ -1,6 +1,8 @@
 # GdAlO₃ 薄膜：磁性原子面奇偶性与交错自旋劈裂
 
-[论文 PDF](GdAlO3.pdf) · [算例索引](cases.csv) · [English](README.md) · [复现方法](REPRODUCING.md)
+[英文研究网页](https://mest-helix.github.io/GdAlO3-film-parity/) · [在线阅读](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [下载 PDF](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [GitHub 逐页阅读（免 PDF 插件）](PAPER.md)
+
+[算例索引](cases.csv) · [English](README.md) · [复现方法](REPRODUCING.md)
 
 本包包含 23 个主要算例及复核脚本。对中性、两面等价、无 SOC 的 G 型薄膜，奇数个 Gd 面允许自旋劈裂。四种弛豫结构中，五层 GdO 终止薄膜的劈裂最强（20.00 meV）。四种薄膜的平行态能量均更低；[七层 AlO₂ 与 GdO 的弛豫能差](stage7/table1-seven.csv)分别为 −52.28 与 −60.31 meV/Gd。
 
