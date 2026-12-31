@@ -12,9 +12,9 @@ D=Path(__file__).resolve().parent
 plt.rcParams.update({'font.family':'DejaVu Sans','mathtext.fontset':'dejavusans','pdf.fonttype':42,'svg.fonttype':'path'})
 rows=[r for r in csv.DictReader((D/'stack.csv').open()) if r['method']=='SCF']
 assert len(rows)==8
-f=plt.figure(figsize=(3.40,3.0))
+f=plt.figure(figsize=(3.40,356.4/72))
 ax=f.add_axes([0,0,1,1])
-ax.set(xlim=(0,244.8),ylim=(3.6,219.6))
+ax.set(xlim=(0,244.8),ylim=(3.6,360))
 ax.axis('off')
 ink='#132c44';grey='#39536b';blue='#165b96';red='#b53c17';line='#aabac6'
 def txt(x,y,t,sz=8,c=ink,weight='normal',ha='center'):
@@ -23,8 +23,11 @@ def box(x,y,w,h,c):
     ax.add_patch(Rectangle((x,y),w,h,facecolor=c,edgecolor='none'))
 def rule(x,x2,y,lw=.45,c=line):
     ax.plot([x,x2],[y,y],color=c,lw=lw)
-for col,(label,n,sym,sg) in enumerate([(r'(a)  AlO$_2$ termination',2,r'\mathcal{PT}','-'),
-                                       ('(b)  GdO termination',3,r'm_z','+')]):
+from crystal import draw
+draw(ax,txt,ink,grey,blue,red)
+rule(5,240,222,.65,grey)
+for col,(label,n,sym,sg) in enumerate([(r'(c)  AlO$_2$ termination',2,r'\mathcal{PT}','-'),
+                                       ('(d)  GdO termination',3,r'm_z','+')]):
     x=61+122.4*col
     txt(x,212,label,8.3,ink,'bold')
     for i in range(5):
@@ -41,7 +44,7 @@ for col,(label,n,sym,sg) in enumerate([(r'(a)  AlO$_2$ termination',2,r'\mathcal
             if sign>0:ax.plot([u,u],[y-2.4,y+2.4],color='white',lw=1)
     txt(x,135.0,rf'$N={n}\quad {sym}\quad D_t={sg}D_b$',8.2)
 rule(5,240,125.5,.65,grey)
-txt(6,116,r'(c)  $G$-type order, SCF:  $S_8(\mathbf{q}_0)$  (meV)',8.6,ink,'bold','left')
+txt(6,116,r'(e)  $G$-type order, SCF:  $S_8(\mathbf{q}_0)$  (meV)',8.6,ink,'bold','left')
 txt(122,101,r'AlO$_2$ faces',8,ink,'bold')
 txt(201,101,'GdO faces',8,ink,'bold')
 for x in [85,164]:rule(x,x+75,94.5)

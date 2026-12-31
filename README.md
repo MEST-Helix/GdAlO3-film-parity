@@ -6,7 +6,7 @@
 
 [Read the paper](GdAlO3.pdf) · [中文说明](README.zh-CN.md) · [Reproduction guide](REPRODUCING.md) · [23 calculations](cases.csv) · [Citation](CITATION.cff)
 
-This repository accompanies the manuscript dated 23 December 2026. It contains the numerical evidence for the thickness and termination comparison in symmetric, neutral GdAlO₃(001) films. It is a research snapshot, not a claim of publication.
+This repository accompanies the manuscript revised on 31 December 2026. [Figure 1](arxiv/analysis/Fig1.png) shows the orthorhombic GdAlO₃ structure and G-type order alongside the thickness and termination comparison for symmetric, neutral (001) films. It is a research snapshot, not a claim of publication.
 
 ## What changes with thickness?
 

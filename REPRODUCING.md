@@ -11,7 +11,7 @@ Use the repository root as the working directory. The scripts were tested with C
 
 | Evidence | Data and method |
 |---|---|
-| Fig. 1 | stack_data.py reads scf.xml and accepted.xml. stack.py draws only rows tagged SCF. L counts chemical planes. The reference rank is the electron count divided by two. |
+| Fig. 1 | For panels (a,b), crystal.py reads the bulk QE input bulk-G.in (MAGNDATA 0.410, Pbnm) and checks that all six Gd neighbors within 4.15 Å have opposite spin. This checks the input order, not its stability. Panels (c,d) show five chemical planes. For (e), stack_data.py reads scf.xml and accepted.xml; stack.py draws only SCF rows. The reference rank is the electron count divided by two. |
 | Fig. 2 | mirror.py uses the four relaxed potentials. Ranks are sorted per spin, not tracked by orbital character. k is fractional in plane. mirror.csv uses meV; panels (a) and (d) display numerical residuals in μeV. |
 | Fig. 2(d) sensitivity | check_pt.py compares the original star-david quartet with the pair-10 mirror pair for Gd7 at fixed potential. pt_check.csv reports μeV. This separate check is not included in the original seven probe points in cases.csv. A trial at 1e-12 Ry reported an unconverged eigenvalue and is excluded. |
 | Fig. 3 | projections.py reads proj.out, atomic_proj.xml and SCF energies for both five-plane reference films. The plotted window is ±0.5 eV with 50 meV Gaussian broadening. |
