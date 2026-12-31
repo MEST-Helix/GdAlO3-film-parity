@@ -22,9 +22,6 @@ for i,site in enumerate(frac[:4] @ cell):
     nn = (r>0.001)&(r<4.15)
     assert np.all(spin[nn]==-signs[i])
     assert sorted(np.round(delta[nn,2],4))==[-3.722,0,0,0,0,3.722]
-    if i==0:
-        shell = delta[nn]
-        neighbors = spin[nn]
     print('Gd',i+1,'spin',signs[i], 'opposite neighbors (A)',np.round(np.sort(r[nn]),3))
 
 def draw(ax,txt,ink,grey,blue,red):
@@ -43,7 +40,7 @@ def draw(ax,txt,ink,grey,blue,red):
         return np.array([[c,s,0],[-s*np.sin(e),c*np.sin(e),np.cos(e)],
                          [s*np.cos(e),-c*np.cos(e),np.sin(e)]]).T
     txt(61,352,r'(a)  GdAlO$_3$  ($Pbnm$)',8.4,ink,'bold')
-    txt(185,352,r'(b)  $G$-type order',8.4,ink,'bold')
+    txt(185,352,r'(b)  $G$-type AFM',8.4,ink,'bold')
     # Complete tilted octahedra for the two Al layers bracketing a GdO plane.
     basis=project(33,22)
     center=np.array([.5,.5,.25])@cell
@@ -76,20 +73,35 @@ def draw(ax,txt,ink,grey,blue,red):
     for u,c,label in [(28,'#414884','Gd'),(60,teal,'Al'),(90,O,'O')]:
         dot((u-9,232),2.9,c)
         txt(u+1,232,label,7.7)
-    # Oblique view of the actual nearest-neighbor star. The a axis is horizontal.
-    basis=project(9,34)
-    origin=np.array([185,292])
-    pts=origin+12*(shell@basis)[:,:2]
-    ring=pts[shell[:,2]==0]
-    theta=np.arctan2(*(ring-origin).T[::-1])
-    ax.add_patch(Polygon(ring[np.argsort(theta)],fc='#eef4f8',ec='#9cb3c2',
-                         lw=.6,ls='--',zorder=1))
-    for u in pts:
-        line(u,origin,'#849aaa',.9)
-    for p,s in zip([origin,*pts],[signs[0],*neighbors]):
+    # Eight actual Gd positions surrounding the same Al site, not a unit-cell count.
+    # Each face is a compensated four-site patch of one (001) GdO plane.
+    al0 = np.array([.5,0,.5]) @ cell
+    idx = np.argsort(np.linalg.norm(gd-al0,axis=1))[:8]
+    block, labels = gd[idx]-al0, spin[idx]
+    assert sorted(labels)==[-1]*4+[1]*4
+    dist = np.linalg.norm(block[:,None]-block[None,:],axis=-1)
+    links = (dist>0.001) & (dist<4.15)
+    assert np.all(links.sum(axis=1)==3)
+    assert np.all((labels[:,None]*labels[None,:])[links]==-1)
+    inter = links & (block[:,2,None]!=block[None,:,2])
+    assert np.all(inter.sum(axis=1)==1)
+    basis=project(23,30)
+    pts=np.array([185,292])+15*(block@basis)[:,:2]
+    for layer in np.unique(block[:,2]):
+        sel=np.flatnonzero(block[:,2]==layer)
+        assert len(sel)==4 and labels[sel].sum()==0
+        ring=sel[np.argsort(np.arctan2(block[sel,1],block[sel,0]))]
+        ring=np.roll(ring,-np.argmin(block[ring,0]))  # start at negative a on both planes
+        assert np.all(links[ring,np.roll(ring,1)])
+        ax.add_patch(Polygon(pts[ring],fc='#eaf3f8',ec='#7896aa',lw=.8,zorder=1))
+        print('GdO level (A relative to Al):',layer,'cyclic spin signs:',labels[ring])
+    for i,j in zip(*np.where(np.triu(inter))):
+        ax.plot(*pts[[i,j]].T,color='#6b869a',lw=.85,ls=(0,(3,1.9)),zorder=1.5)
+    for p,s in zip(pts,labels):
         c=blue if s>0 else red
-        dot(p,3.85,c)
         d=basis[0,:2]*s
-        arrow(p-d*10,p+d*12,c,1.55)
+        d/=np.linalg.norm(d)
+        dot(p,4,c)
+        arrow(p-d*10,p+d*11,c,1.55)
         line(p-d*3,p+d*3,'white',1)
-    txt(185,232,'4 in plane + 2 out of plane',7.55,grey)
+    txt(185,232,r'$M_{\mathrm{net}}=0$',9,ink,'bold')
