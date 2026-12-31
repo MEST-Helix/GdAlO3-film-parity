@@ -4,7 +4,9 @@
 
 **Wei Ren** · Physics Department, Materials Genome Institute, International Centre for Quantum and Molecular Structures, Shanghai University, Shanghai, 200444, China
 
-**[Research website](https://mest-helix.github.io/GdAlO3-film-parity/)** · [Read online](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [Download PDF](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [Read on GitHub without a PDF viewer](PAPER.md)
+**[Read the full paper on GitHub](GdAlO3.md)** · [Open PDF directly](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [Five-page reader](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [Research website](https://mest-helix.github.io/GdAlO3-film-parity/)
+
+If `GdAlO3.pdf` opens a blank preview, select **[GdAlO3.md](GdAlO3.md)** in the file list. It contains the full text, equations, figures, and table without requiring GitHub’s PDF viewer.
 
 [中文说明](README.zh-CN.md) · [Reproduction guide](REPRODUCING.md) · [23 calculations](cases.csv) · [Citation](CITATION.cff)
 

@@ -1,6 +1,8 @@
 # GdAlO₃ 薄膜：磁性原子面奇偶性与交错自旋劈裂
 
-[英文研究网页](https://mest-helix.github.io/GdAlO3-film-parity/) · [在线阅读](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [下载 PDF](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [GitHub 逐页阅读（免 PDF 插件）](PAPER.md)
+**[直接在 GitHub 阅读全文](GdAlO3.md)** · [打开 PDF 原文](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [逐页阅读](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [英文研究网页](https://mest-helix.github.io/GdAlO3-film-parity/)
+
+如果点击 `GdAlO3.pdf` 后出现空白或加载失败，请打开文件列表中的 **[GdAlO3.md](GdAlO3.md)**。该版本含正文、公式、插图与表格，不依赖 GitHub 的 PDF 预览器。
 
 [算例索引](cases.csv) · [English](README.md) · [复现方法](REPRODUCING.md)
 

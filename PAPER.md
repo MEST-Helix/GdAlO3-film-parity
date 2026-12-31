@@ -2,7 +2,7 @@
 
 Xiang Yang Kong and Wei Ren · 31 December 2026
 
-[Study overview](https://mest-helix.github.io/GdAlO3-film-parity/) · [PDF file](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [Alternative PDF download](https://github.com/MEST-Helix/GdAlO3-film-parity/raw/refs/heads/main/GdAlO3.pdf) · [LaTeX source](arxiv/source/GdAlO3.tex)
+**[Full text on GitHub](GdAlO3.md)** · [Open PDF directly](https://mest-helix.github.io/GdAlO3-film-parity/GdAlO3.pdf) · [Five-page reader](https://mest-helix.github.io/GdAlO3-film-parity/paper.html) · [LaTeX source](arxiv/source/GdAlO3.tex)
 
 These five page images come directly from the manuscript. Select any page to enlarge it.
 
